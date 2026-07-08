@@ -1,0 +1,279 @@
+# ==========================================
+# Global Project Configuration
+# Project: AML Mitochondrial Proteome Dependencies
+# ==========================================
+
+# 1. Directory Structure (Relative to project root)
+DIRECTORIES:
+  # Base Data Directories
+  DATA_BASE: "data"
+  DATA_RAW: "data/raw"
+  DATA_INTERIM: "data/interim"
+  DATA_PROCESSED: "data/processed"
+  DATA_RAW_DEPMAP26Q1: "data/raw/depmap26q1"
+  DATA_RAW_DEPMAP25Q3: "data/raw/depmap25q3"
+  DATA_RAW_DEPMAP24Q4: "data/raw/depmap24q4"
+  DATA_RAW_GENE_CONSTRAINT: "data/raw/gene_constraint"
+  DATA_RAW_IMPC: "data/raw/impc"
+  DATA_RAW_GENESETS: "data/raw/genesets"
+
+# 2. Global Analysis Variables (User preferred format)
+GLOBAL_VARS:
+  # General
+  RANDOM_SEED: 42
+  FDR_THRESHOLD: 0.05
+  LFC_THRESHOLD: 1.0
+  # DepMap release used by default across every pipeline entry point
+  # (single source of truth; override per-call with release=/dataset_version=).
+  DEFAULT_DEPMAP_RELEASE: "DEPMAP25Q3"
+  
+  # Cell Line & Disease Focus
+  TARGET_DISEASE: "Acute Myeloid Leukemia"
+  TARGET_CELL_LINES: ["THP1", "KU812"]
+
+  # Gene Sets of Interest
+  MT_AARS_GENES: ["VARS2", "TARS2", "SARS2", "RARS2", "PARS2", "NARS2", "MARS2"]
+  
+# 3. Dataset-Specific Parameters
+DATASETS:
+  # Registered datasets will be added here by `./manage.py add_dataset <dataset_name>`.
+  DEPMAP25Q3:
+    VERSION: "25Q3"
+    RELEASE_NAME: "DepMap Public 25Q3"
+    SOURCE_URL: "https://depmap.org/portal/download/"
+    FILES:
+      # --- Achilles CRISPR screens (model-level, post-Chronos) ---
+      CRISPR_INFERRED_COMMON_ESSENTIALS: "CRISPRInferredCommonEssentials.csv"
+      CRISPR_GENE_EFFECT: "CRISPRGeneEffect.csv"                           # Gene effect (copy-number corrected, scaled)
+      CRISPR_GENE_DEPENDENCY: "CRISPRGeneDependency.csv"                   # Dependency probability
+      CRISPR_SCREEN_MAP: "CRISPRScreenMap.csv"                             # ModelID → ScreenID mapping
+
+      # --- Achilles CRISPR screens (screen-level, post-Chronos) ---
+      SCREEN_GENE_EFFECT: "ScreenGeneEffect.csv"                           # Screen-level gene effect
+      SCREEN_SEQUENCE_MAP: "ScreenSequenceMap.csv"                         # SequenceID → ScreenID mapping
+
+      # --- Expression (RNA-seq) ---
+      EXPRESSION_TPM: "OmicsExpressionTPMLogp1HumanProteinCodingGenes.csv" # log2(TPM+1) protein-coding genes
+      EXPRESSION_TPM_ALL_GENES: "OmicsExpressionTPMLogp1HumanAllGenes.csv" # log2(TPM+1) all genes (superset of protein-coding)
+
+      # --- Copy number (WGS) ---
+      CN_GENE_WGS: "OmicsCNGeneWGS.csv"                                   # Gene-level CN from WGS (linear-scale)
+
+      # --- Mutations ---
+      SOMATIC_MUTATIONS: "OmicsSomaticMutations.csv"                       # Full MAF-like somatic calls
+      MUTATIONS_MATRIX_DAMAGING: "OmicsSomaticMutationsMatrixDamaging.csv"  # Binary damaging mutation matrix
+      MUTATIONS_MATRIX_HOTSPOT: "OmicsSomaticMutationsMatrixHotspot.csv"   # Binary hotspot mutation matrix
+
+      # --- Genomic signatures ---
+      GLOBAL_SIGNATURES: "OmicsGlobalSignatures.csv"                       # Ploidy, CIN, WGD, LoH, MSI, Aneuploidy
+
+      # --- Metadata ---
+      MODEL: "Model.csv"                                                   # Cell line / model metadata
+      MODEL_CONDITION: "ModelCondition.csv"                                # Assay condition metadata
+      OMICS_PROFILES: "OmicsProfiles.csv"                                  # Omics sequencing metadata / ID mapping
+      SUBTYPE_MATRIX: "SubtypeMatrix.csv"                                  # One-hot model × subtype membership
+      SUBTYPE_TREE: "SubtypeTree.csv"                                      # Cancer subtype tree structure
+      COMMON_ESSENTIAL_CONTROLS: "AchillesCommonEssentialControls.csv"     # Known common essentials list
+      NONESSENTIAL_CONTROLS: "AchillesNonessentialControls.csv"           # Known common nonessentials list
+      GENE_METADATA: "Gene.csv"                                           # Gene metadata mapping
+
+  DEPMAP26Q1:
+    VERSION: "26Q1"
+    RELEASE_NAME: "DepMap Public 26Q1"
+    SOURCE_URL: "https://depmap.org/portal/download/"
+    FILES:
+      # --- Achilles CRISPR screens (model-level, post-Chronos) ---
+      CRISPR_INFERRED_COMMON_ESSENTIALS: "CRISPRInferredCommonEssentials.csv"
+      CRISPR_GENE_EFFECT: "CRISPRGeneEffect.csv"                           # Gene effect (copy-number corrected, scaled)
+      CRISPR_GENE_DEPENDENCY: "CRISPRGeneDependency.csv"                   # Dependency probability
+      CRISPR_SCREEN_MAP: "CRISPRScreenMap.csv"                             # ModelID → ScreenID mapping
+
+      # --- Achilles CRISPR screens (screen-level, post-Chronos) ---
+      SCREEN_GENE_EFFECT: "ScreenGeneEffect.csv"                           # Screen-level gene effect
+      SCREEN_SEQUENCE_MAP: "ScreenSequenceMap.csv"                         # SequenceID → ScreenID mapping
+
+      # --- Expression (RNA-seq) ---
+      EXPRESSION_TPM: "OmicsExpressionTPMLogp1HumanProteinCodingGenes.csv" # log2(TPM+1) protein-coding genes
+      EXPRESSION_TPM_ALL_GENES: "OmicsExpressionTPMLogp1HumanAllGenes.csv" # log2(TPM+1) all genes (superset of protein-coding)
+
+      # --- Copy number (WGS) ---
+      CN_GENE_WGS: "OmicsCNGeneWGS.csv"                                   # Gene-level CN from WGS (linear-scale)
+
+      # --- Mutations ---
+      SOMATIC_MUTATIONS: "OmicsSomaticMutations.csv"                       # Full MAF-like somatic calls
+      MUTATIONS_MATRIX_DAMAGING: "OmicsSomaticMutationsMatrixDamaging.csv"  # Binary damaging mutation matrix
+      MUTATIONS_MATRIX_HOTSPOT: "OmicsSomaticMutationsMatrixHotspot.csv"   # Binary hotspot mutation matrix
+
+      # --- Genomic signatures ---
+      GLOBAL_SIGNATURES: "OmicsGlobalSignatures.csv"                       # Ploidy, CIN, WGD, LoH, MSI, Aneuploidy
+
+      # --- Metadata ---
+      MODEL: "Model.csv"                                                   # Cell line / model metadata
+      MODEL_CONDITION: "ModelCondition.csv"                                # Assay condition metadata
+      OMICS_PROFILES: "OmicsProfiles.csv"                                  # Omics sequencing metadata / ID mapping
+      SUBTYPE_MATRIX: "SubtypeMatrix.csv"                                  # One-hot model × subtype membership
+      SUBTYPE_TREE: "SubtypeTree.csv"                                      # Cancer subtype tree structure
+
+  # DepMap Public 24Q4 — expression-focused subset of the release: RNA-seq
+  # expression matrices + single-sample gene-set enrichment (ssGSEA) + profile
+  # metadata. NOT a full mirror — no CRISPR / copy-number / mutation files were
+  # downloaded for this release. Kept as an earlier expression snapshot alongside
+  # the 25Q3 / 26Q1 releases (app: DepMapVariablyEssential expression context).
+  # NB: the all-genes TPM and the ssGSEA-Profile matrices are indexed by ProfileID
+  # (map to ModelID via OMICS_PROFILES / OmicsDefaultModelProfiles), whereas
+  # OmicsExpressionGeneSetEnrichment.csv is ModelID-indexed.
+  DEPMAP24Q4:
+    VERSION: "24Q4"
+    RELEASE_NAME: "DepMap Public 24Q4"
+    SOURCE_URL: "https://depmap.org/portal/download/"
+    FILES:
+      # --- Expression (RNA-seq, log2(TPM+1)) ---
+      EXPRESSION_TPM_ALL_GENES_PROFILE: "OmicsExpressionAllGenesTPMLogp1Profile.csv"                            # All genes (HGNC symbol + Ensembl); ProfileID-indexed; unstranded RSEM
+      EXPRESSION_TPM_PROTEIN_CODING_BATCH_CORRECTED: "OmicsExpressionProteinCodingGenesTPMLogp1BatchCorrected.csv"  # Protein-coding; ComBat strandedness batch-correction
+
+      # --- ssGSEA single-sample gene-set enrichment (from log2(TPM+1) z-scores) ---
+      EXPRESSION_GENE_SET_ENRICHMENT: "OmicsExpressionGeneSetEnrichment.csv"                                    # ssGSEA pathway scores; ModelID-indexed
+      EXPRESSION_GENE_SET_ENRICHMENT_PROFILE: "OmicsExpressionGeneSetEnrichmentProfile.csv"                     # ssGSEA pathway scores; ProfileID-indexed
+
+      # --- Metadata ---
+      OMICS_PROFILES: "OmicsProfiles.csv"                                                                       # Profile metadata / ID mapping (ProfileID -> ModelID, ModelConditionID, Datatype, Source, Stranded, ...)
+
+  # Germline population-constraint & gene-category datasets (external; static, versioned).
+  # Downloaded 2026-07-02. Used to relate DepMap essentiality tiers to human population
+  # mutation intolerance and dosage/inheritance categories (app: DepMapVariablyEssential).
+  GENE_CONSTRAINT:
+    VERSION: "2026-07-02"
+    RELEASE_NAME: "Gene constraint & category resources"
+    FILES:
+      GNOMAD_V2_LOF_BY_GENE: "gnomad.v2.1.1.lof_metrics.by_gene.txt.bgz"   # pLI, oe_lof_upper (LOEUF), mis_z; key gene_id (Ensembl)
+      GNOMAD_V4_CONSTRAINT: "gnomad.v4.1.constraint_metrics.tsv"           # lof.pLI, lof.oe_ci.upper (LOEUF), mis.z_score, cds_length
+      SHET_GENEBAYES: "s_het_estimates.genebayes.tsv"                      # Zeng et al. 2024 posterior s_het (post_mean); key ensg
+      CLINGEN_DOSAGE: "ClinGen_gene_curation_list_GRCh38.tsv"             # Haploinsufficiency / Triplosensitivity scores (skiprows=5)
+      G2P_ALLELIC_REQUIREMENT: "G2P_all.csv"                             # Gene2Phenotype allelic requirement (mono-/bi-allelic = AD/AR)
+    SOURCES:
+      GNOMAD_V2_LOF_BY_GENE: "https://storage.googleapis.com/gcp-public-data--gnomad/release/2.1.1/constraint/gnomad.v2.1.1.lof_metrics.by_gene.txt.bgz"
+      GNOMAD_V4_CONSTRAINT: "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1/constraint/gnomad.v4.1.constraint_metrics.tsv"
+      SHET_GENEBAYES: "https://zenodo.org/record/7939768/files/s_het_estimates.genebayes.tsv"
+      CLINGEN_DOSAGE: "https://ftp.clinicalgenome.org/ClinGen_gene_curation_list_GRCh38.tsv"
+      G2P_ALLELIC_REQUIREMENT: "https://www.ebi.ac.uk/gene2phenotype/api/panel/all/download/"
+  # International Mouse Phenotyping Consortium (IMPC) — genome-wide, single-gene
+  # mouse knockout phenotyping. Analysis-ready CSV reports from the IMPC bulk
+  # data release `results/` directory. Downloaded 2026-07-09 (release 24.0).
+  # Brings an orthogonal, in-vivo mammalian gene-essentiality / phenotype axis
+  # (viability, fertility, MP associations) alongside the DepMap CRISPR
+  # cell-line essentiality axis (app: MousePhenotypeAnalysis).
+  IMPC:
+    VERSION: "24.0"
+    RELEASE_NAME: "IMPC Data Release 24.0"
+    RELEASE_DATE: "2026-03-16"
+    SOURCE_URL: "https://ftp.ebi.ac.uk/pub/databases/impc/all-data-releases/latest/results/"
+    WEB_PORTAL: "https://www.mousephenotype.org"
+    FILES:
+      # --- Full statistical pipeline dump (significant AND non-significant) ---
+      STATISTICAL_RESULTS_ALL: "statistical-results-ALL.csv.gz"            # Every (gene x parameter x zygosity x centre) statistical result (OpenStats)
+
+      # --- Genotype->phenotype assertions (statistically SIGNIFICANT calls only) ---
+      GENOTYPE_PHENOTYPE_ALL: "genotype-phenotype-assertions-ALL.csv.gz"   # Significant gene->MP associations, all resources
+      GENOTYPE_PHENOTYPE_IMPC: "genotype-phenotype-assertions-IMPC.csv.gz" # IMPC current-pipeline subset
+      GENOTYPE_PHENOTYPE_3I: "genotype-phenotype-assertions-3I.csv.gz"     # Infection/Immunity/Inflammation (3i) subset
+      GENOTYPE_PHENOTYPE_EUROPHENOME: "genotype-phenotype-assertions-EUROPHENOME.csv.gz"  # Legacy EuroPhenome
+      GENOTYPE_PHENOTYPE_MGP: "genotype-phenotype-assertions-MGP.csv.gz"   # Legacy Sanger Mouse Genetics Project
+
+      # --- Essentiality-adjacent screens (primary interest for this project) ---
+      VIABILITY: "viability.csv.gz"                                        # Homozygous lethal / subviable / viable call per KO line
+      FERTILITY_SUMMARY: "fertility-1-summary.csv.gz"                      # Fertility status counts by sex
+      FERTILITY_CONFLICTING: "fertility-2-conflicting.csv.gz"             # Genes with conflicting fertility calls
+      FERTILITY_DETAILED: "fertility-3-detailed.csv.gz"                    # Per-line male/female fertility observations
+
+      # --- Gene <-> MP-term association summaries ---
+      GENE_MP_ASSOCIATION_1: "gene-mp-association-1.csv.gz"                # Gene -> top-level MP term (with zygosity)
+      GENE_MP_ASSOCIATION_2: "gene-mp-association-2.csv.gz"               # Per-gene viability summary by centre
+
+      # --- Phenotype-hit rollups ---
+      PHENOTYPE_HITS_PER_GENE: "phenotypeHitsPerGene.csv.gz"              # Significant phenotypes & hit counts per gene (incl. zero-hit genes)
+      PHENOTYPE_HITS_PER_LINE: "phenotypeHitsPerLine.csv.gz"             # Distribution of hits per colony by zygosity
+      PHENOTYPE_HITS_PER_PARAMETER: "phenotypeHitsPerParameter.csv.gz"    # Genes significant for each measured parameter
+      PHENOTYPE_HITS_PER_PROCEDURE: "phenotypeHitsPerProcedure.csv.gz"    # Genes significant for each procedure
+      PROCEDURE_COMPLETENESS: "procedureCompletenessAndPhenotypeHits.csv.gz"  # Per gene/line: which MP terms tested vs significant
+
+      # --- Expression & data overview ---
+      LACZ_EXPRESSION: "laczExpression.csv.gz"                            # Adult LacZ reporter expression across tissues
+      DATA_OVERVIEW_SUMMARY: "data-overview-1-summary.csv.gz"             # Global counters (genes, lines, hits, data points)
+      DATA_OVERVIEW_TOP_LEVEL_MP: "data-overview-2-top-level-mp.csv.gz"   # Top-level MP completeness
+      DATA_OVERVIEW_MP: "data-overview-3-mp.csv.gz"                       # Per-MP-term completeness
+      HITS_PER_TOP_MP_ANNOTATIONS: "hits-per-top-mp-1-annotations.csv.gz" # Significance rate per top-level MP (by call)
+      HITS_PER_TOP_MP_LINES: "hits-per-top-mp-2-lines.csv.gz"             # Significance rate per top-level MP (by line)
+      HITS_PER_TOP_MP_GENES: "hits-per-top-mp-3-genes.csv.gz"             # Significance rate per top-level MP (by gene)
+    SOURCES:
+      # All files live under the single release results/ directory (see SOURCE_URL).
+      RESULTS_DIR: "https://ftp.ebi.ac.uk/pub/databases/impc/all-data-releases/latest/results/"
+  # Gene-set collections for GSEA / EnrichmentMap over the variable-essentiality
+  # hits: Gene Ontology, curated pathway databases (Reactome/WikiPathways/KEGG),
+  # MitoCarta3.0 (mitochondrial proteome + MitoPathways), and AML leukemic-stem-
+  # cell signatures. Static reference data spanning human and mouse. Assembled as
+  # a 2024-10 snapshot (per-collection upstream dates differ — see comments/SOURCES;
+  # MitoCarta3.0 is the 2021 NAR release). GO and MitoCarta3.0 are the primary
+  # enrichment spaces for this project (app: DepMapVariablyEssential GSEA).
+  #
+  # NB: files keep their on-disk subdirectory layout under
+  # DIRECTORIES.DATA_RAW_GENESETS (HumanGeneSets/, MouseGeneSets/,
+  # MitoCarta/{Human,Mouse}/), so each FILES value is a path RELATIVE to that
+  # raw dir (join with DATA_RAW_GENESETS), not a bare filename like the other
+  # datasets. Use the *symbol* variants for DepMap CRISPR (symbol-keyed) work.
+  GENESETS:
+    VERSION: "2024-10"
+    RELEASE_NAME: "Gene-set collections for GSEA (GO, pathways, MitoCarta3.0, AML LSC signatures)"
+    FILES:
+      # --- Human: tabular gene-set tables (columns: ID / gene_set [comma-sep members] / Description; 2024-10-16 snapshot) ---
+      HUMAN_GO_TABLE: "HumanGeneSets/GO_geneSets_2024_Oct_16.tsv"             # ~22,934 GO terms (GO:####### + symbols)
+      HUMAN_KEGG_TABLE: "HumanGeneSets/KEGG_geneSets_2024_Oct_16.tsv"         # ~360 KEGG pathways
+      HUMAN_REACTOME_TABLE: "HumanGeneSets/Reactome_geneSets_2024_Oct_16.tsv" # ~2,570 Reactome pathways
+      HUMAN_WIKIPATHWAY_TABLE: "HumanGeneSets/WikiPathway_geneSets_2024_Oct_16.tsv"  # ~894 WikiPathways
+      HUMAN_CUSTOM: "HumanGeneSets/Custom_geneSets.tsv"                       # Project-curated (ID/gene_set only): EPPERT_CE_HSC_LSC, IVANOVA_HEMATOPOIESIS_STEM_CELL (MSigDB C2)
+
+      # --- Human: Bader Lab EM_Genesets GMT — GO + curated pathways, HGNC-symbol-keyed (see SOURCES.BADERLAB) ---
+      HUMAN_EM_GO_ALLPATHWAYS_IEA: "HumanGeneSets/Human_GO_AllPathways_noPFOCR_with_GO_iea_October_01_2024_symbol.gmt"          # GO (BP+MF+CC, incl. IEA) + all pathways; Oct 01 2024 (~29,437 sets)
+      HUMAN_EM_GOBP_ALLPATHWAYS_NOIEA: "HumanGeneSets/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_noPATHWAYWIZ_noSMPDB_July_01_2024_symbol.gmt"       # GOBP (no IEA) + pathways; July 01 2024 (~18,518 sets)
+      HUMAN_EM_GOBP_GOCC_ALLPATHWAYS_NOIEA: "HumanGeneSets/Human_GOBP_GOCC_AllPathways_noPFOCR_no_GO_iea_noPATHWAYWIZ_noSMPDB_July_01_2024_symbol.gmt"  # GOBP+GOCC (no IEA) + pathways; July 01 2024 (~20,525 sets)
+
+      # --- Human: AML leukemic-stem-cell / hematopoiesis signatures, GMT (see SOURCES.AML_LSC) ---
+      HUMAN_HEMATOPOIESIS_LSC: "HumanGeneSets/hematopoiesis_LSC.gmt"          # 17 sets: LSPC-Quiescent/Primed/Cycle & GMP/ProMono/Mono/cDC-like blast states + LSC104_UP/DOWN + LSCp/LSCm
+
+      # --- Mouse: tabular gene-set tables (ID / gene_set / Description; 2024-10-16 snapshot) ---
+      MOUSE_GO_TABLE: "MouseGeneSets/GO_geneSets_2024_Oct_16.tsv"             # ~22,964 GO terms
+      MOUSE_KEGG_TABLE: "MouseGeneSets/KEGG_geneSets_2024_Oct_16.tsv"         # ~356 KEGG pathways
+      MOUSE_REACTOME_TABLE: "MouseGeneSets/Reactome_geneSets_2024_Oct_16.tsv" # ~1,715 Reactome pathways
+      MOUSE_WIKIPATHWAY_TABLE: "MouseGeneSets/WikiPathway_geneSets_2024_Oct_16.tsv"  # ~202 WikiPathways
+
+      # --- Mouse: Bader Lab EM_Genesets GMT — GOBP (incl. IEA) + all pathways, Sept 16 2024; one file per identifier type ---
+      MOUSE_EM_GOBP_ALLPATHWAYS_IEA_SYMBOL: "MouseGeneSets/Mouse_GOBP_AllPathways_noPFOCR_with_GO_iea_September_16_2024_symbol.gmt"      # MGI gene symbols
+      MOUSE_EM_GOBP_ALLPATHWAYS_IEA_ENTREZ: "MouseGeneSets/Mouse_GOBP_AllPathways_noPFOCR_with_GO_iea_September_16_2024_entrezgene.gmt"  # NCBI Entrez Gene IDs
+      MOUSE_EM_GOBP_ALLPATHWAYS_IEA_ENSEMBL: "MouseGeneSets/Mouse_GOBP_AllPathways_noPFOCR_with_GO_iea_September_16_2024_ensembl.gmt"    # Ensembl gene IDs
+
+      # --- MitoCarta3.0 — Broad Institute mitochondrial proteome (Rath et al., NAR 2021; see SOURCES.MITOCARTA) ---
+      MITOCARTA_HUMAN_TSV: "MitoCarta/Human/Human.MitoCarta3.0.tsv"          # Flat 48-col table; 1,136 mito genes; SubMitoLocalization + inline MitoCarta3.0_MitoPathways column
+      MITOCARTA_HUMAN_XLS: "MitoCarta/Human/Human.MitoCarta3.0.xls"          # Multi-sheet: A=curated list, B=all-genes localization scores, C=MitoPathways ontology (149 pathways)
+      MITOCARTA_MOUSE_XLS: "MitoCarta/Mouse/Mouse.MitoCarta3.0.xls"          # Multi-sheet mouse; 1,140 mito genes (no flat .tsv provided upstream)
+    SOURCES:
+      # Bader Lab EnrichmentMap gene sets: dated monthly-release folders
+      # <Month_DD_YYYY>/<Species>/<idtype>/. Amalgamates GO with Reactome,
+      # WikiPathways, HumanCyc, NetPath, PathBank, MSigDB-C2, etc. (KEGG dropped
+      # from these compilations ~2016 for licensing). Cite Merico et al. 2010.
+      BADERLAB: "http://download.baderlab.org/EM_Genesets/"                  # Merico D et al., PLoS ONE 2010, e13984 (PMID 21085593)
+      # MitoCarta3.0 landing page; direct files under
+      # https://personal.broadinstitute.org/scalvo/MitoCarta3.0/ (Sarah Calvo, Broad).
+      MITOCARTA: "https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways"  # Rath S et al., Nucleic Acids Res 2021;49(D1):D1541-D1547 (PMID 33174596)
+      # AML LSC signatures (hematopoiesis_LSC.gmt): LSPC/blast states from Zeng
+      # et al. Nat Med 2022 (refining van Galen et al. Cell 2019); LSC104/LSC17
+      # from Ng et al. Nature 2016. Custom_geneSets MSigDB C2 sets: Eppert et al.
+      # Nat Med 2011 and Ivanova et al. Science 2002.
+      AML_LSC: "https://doi.org/10.1038/s41591-022-01819-x"                  # Zeng AGX et al., Nat Med 2022;28(6):1212-1223
+      # GO/KEGG/Reactome/WikiPathways tabular *.tsv exports (ID/gene_set/Description,
+      # 2024-10-16) are project-assembled from these upstream databases.
+      PATHWAY_TABLES: "geneontology.org · reactome.org · genome.jp/kegg · wikipathways.org"  # 2024-10-16 tabular snapshot
+
+# 4. Environment & Execution
+EXECUTION:
+  PYTHON_ENV: "lab_env"
+  R_ENV: "aml_renv"
+  MAX_CORES: 8
