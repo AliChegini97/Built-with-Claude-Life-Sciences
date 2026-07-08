@@ -1,0 +1,15 @@
+# Local configuration for app: DepMapVariablyEssential
+# Keep only app-specific parameters here. Global parameters belong in config/global_settings.yaml.
+
+PAN_DEPENDENT:
+  PERCENTILE: 90                     # The percentile of the least-dependent cell line to use (default: 90)
+  HISTOGRAM_BINS: 100                # Number of bins for the rank histogram
+  GAUSSIAN_SMOOTHING_SIGMA: 2        # Sigma parameter for Gaussian smoothing of the histogram
+
+NON_ESSENTIAL:
+  EXPRESSION_THRESHOLD: 0.05         # log2(TPM + 1) threshold for low expression (optimized for Jaccard/F1)
+  CELL_LINE_FRACTION: 0.86           # Fraction of cell lines meeting the threshold (optimized for Jaccard/F1)
+
+VARIABILITY:
+  UNIFORM_REFERENCE_SIZE: 1000       # Size of the uniform reference vector for Wasserstein uniformity
+  GRID_POINTS: 1024                  # Points for KDE density evaluation and crossing/boundary searches
