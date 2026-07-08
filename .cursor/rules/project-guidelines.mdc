@@ -1,0 +1,25 @@
+---
+description: Core project architecture, data, and output conventions
+alwaysApply: true
+---
+
+# Project Guidelines
+
+- Treat datasets as registered inputs in `data/raw/<dataset_name>` and `config/global_settings.yaml`. Do not create an app only because a dataset exists.
+- Treat apps as reproducible workflows for biological questions, thesis analyses, reusable data products, or final figure assembly.
+- Each app should own its `README.md`, `local_config.yaml`, `notebooks/`, `scripts/`, `modules/`, and optional `docs/`.
+- If logic is reused across apps, move it into `shared_utils/python/` or `shared_utils/R/`. Do not import code directly from one app into another.
+- Treat `data/raw/` as immutable. Never overwrite or modify files in raw data directories.
+- Write cleaning or merging outputs to `data/interim/`.
+- Write final matrices prepared for ML or statistical modeling to `data/processed/`.
+- If one app depends on another, pass data through saved `.csv`, `.tsv`, `.parquet`, `.feather`, or `.rds` files in `data/interim/` or `data/processed/`, not direct code coupling.
+- Use Python first for ingestion, cleaning, joins, statistics, modeling, and orchestration.
+- Use R intentionally for visualization-heavy work when its plotting ecosystem is the better fit.
+- Keep final results and thesis figures reproducible from scripts, not notebook state.
+- Use `config/global_settings.yaml` as the only source of global parameters, thresholds, and raw data paths.
+- Load settings through `shared_utils/python/config_loader.py` or `shared_utils/R/config_loader.R` so paths resolve correctly regardless of the execution directory.
+- Scaffold apps with `./manage.py startapp <app_name>`.
+- Register datasets with `./manage.py add_dataset <dataset_name>`.
+- Do not create per-app `results/` folders.
+- Save generated artifacts to centralized outputs under the app namespace, such as `outputs/figures/<app_name>/` or `outputs/tables/<app_name>/`.
+- Track thesis and publication figures in `outputs/figure_manifest.yaml`.
