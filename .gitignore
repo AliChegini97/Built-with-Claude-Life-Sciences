@@ -1,0 +1,117 @@
+# ==========================================
+# Project-Specific Exclusions
+# ==========================================
+apps/DepMapVariablyEssential/test/
+apps/DepMapVariablyEssential/test2/
+.env
+
+# Do not track data contents, except stable empty-directory placeholders
+data/*
+!data/.gitkeep
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Do not track generated outputs (figures, tables, models)
+outputs/
+
+# ==========================================
+# Python Exclusions
+# ==========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# ==========================================
+# R Exclusions
+# ==========================================
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+.RDataTmp
+
+# User-specific files
+.Ruserdata
+
+# Example code in package build process
+*-Ex.R
+
+# Output files from R CMD build
+/*.tar.gz
+
+# Output files from R CMD check
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user/
+
+# knitr and R markdown default cache directories
+*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+# R Environment Variables
+.Renviron
+
+# renv library paths
+renv/library/
+renv/local/
+renv/staging/
+
+# ==========================================
+# IDE-Specific Exclusions
+# ==========================================
+*.code-workspace
+.vscode/
+.DS_Store
+*.log
+
+# Claude Code — ignore only local/transient state; allow shared config
+# (settings.json, commands/, agents/) to be tracked so it syncs across devices
+.claude/settings.local.json
+.claude/worktrees/
+
+# AI Agents State
+.agents/
+.licenses/
