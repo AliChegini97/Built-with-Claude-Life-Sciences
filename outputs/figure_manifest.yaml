@@ -1,0 +1,70 @@
+# Thesis and publication figure registry.
+# Add one entry per final figure or panel once it becomes part of a thesis, paper,
+# presentation, or stable analysis milestone.
+
+figures:
+  # - id: "Fig_1A"
+  #   title: "Short figure or panel title"
+  #   owning_app: "example_app"
+  #   generating_script: "apps/example_app/scripts/create_figure.R"
+  #   input_files:
+  #     - "data/processed/example_app/analysis_ready_table.csv"
+  #   output_files:
+  #     - "outputs/figures/example_app/Fig_1A.pdf"
+  #   caption_note: "Brief note to help draft or recover the thesis caption."
+  #   status: "draft"
+
+  - id: "SSGSEA_repro_percellline"
+    title: "Per-cell-line ssGSEA reproduction (recomputed vs DepMap)"
+    owning_app: "DepMapOmicsSSGSEA"
+    generating_script: "apps/DepMapOmicsSSGSEA/notebooks/visualize_ssgsea_reproduction.ipynb"
+    input_files:
+      - "outputs/tables/DepMapOmicsSSGSEA/correlation_per_cell_line.tsv"
+    output_files:
+      - "outputs/figures/DepMapOmicsSSGSEA/per_cell_line_correlation.png"
+    caption_note: >
+      Distribution of per-cell-line Spearman/Pearson between our Python ssGSEA
+      (Broad ssGSEA2.0 params) and DepMap 24Q4 across ~6,517 matched GO sets.
+      Median Spearman ~0.83. Method: docs/ssgsea_method.md.
+    status: "draft"
+
+  - id: "SSGSEA_repro_pergeneset"
+    title: "Per-gene-set ssGSEA reproduction & gene-set drift"
+    owning_app: "DepMapOmicsSSGSEA"
+    generating_script: "apps/DepMapOmicsSSGSEA/notebooks/visualize_ssgsea_reproduction.ipynb"
+    input_files:
+      - "outputs/tables/DepMapOmicsSSGSEA/correlation_per_gene_set.tsv"
+    output_files:
+      - "outputs/figures/DepMapOmicsSSGSEA/per_gene_set_correlation.png"
+    caption_note: >
+      Per-gene-set Spearman across cell lines (median ~0.92) and its dependence
+      on set size; the left tail marks 2024-GO-vs-legacy-MSigDB membership drift.
+    status: "draft"
+
+  - id: "SSGSEA_backend_agreement"
+    title: "ssGSEA backend agreement (numpy port vs gseapy)"
+    owning_app: "DepMapOmicsSSGSEA"
+    generating_script: "apps/DepMapOmicsSSGSEA/notebooks/visualize_ssgsea_reproduction.ipynb"
+    input_files:
+      - "outputs/tables/DepMapOmicsSSGSEA/ssgsea_scores_numpy.tsv"
+      - "outputs/tables/DepMapOmicsSSGSEA/ssgsea_scores_gseapy.tsv"
+    output_files:
+      - "outputs/figures/DepMapOmicsSSGSEA/backend_agreement.png"
+    caption_note: >
+      Two independent ssGSEA2.0 implementations agree to Pearson ~1.0 — a
+      correctness cross-check of the faithful NumPy port.
+    status: "draft"
+
+  - id: "SSGSEA_es_vs_nes"
+    title: "ssGSEA normalization: ES vs NES vs DepMap (real R oracle)"
+    owning_app: "DepMapOmicsSSGSEA"
+    generating_script: "apps/DepMapOmicsSSGSEA/notebooks/visualize_ssgsea_reproduction.ipynb"
+    input_files:
+      - "outputs/tables/DepMapOmicsSSGSEA/normalization_comparison.json"
+    output_files:
+      - "outputs/figures/DepMapOmicsSSGSEA/normalization_es_vs_nes.png"
+    caption_note: >
+      DepMap's file is the ES output, not NES: the real Broad ssGSEA2.0 nperm=1000
+      NES correlates worse with DepMap than ES (30 cells x 300 GO sets). Residual
+      gap is gene-set drift, not normalization. Source: compare_normalization.py.
+    status: "draft"
