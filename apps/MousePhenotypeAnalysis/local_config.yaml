@@ -1,0 +1,23 @@
+# Local configuration for app: MousePhenotypeAnalysis
+# Keep only app-specific parameters here. Global parameters (the IMPC dataset
+# manifest, paths, release version) belong in config/global_settings.yaml under
+# DATASETS.IMPC.
+
+IMPC:
+  RELEASE: "IMPC"                    # DATASETS key in global_settings.yaml (release 24.0)
+
+VIABILITY:
+  # IMPC viability categories collapsed to an organismal-essentiality tier, for
+  # concordance with DepMap cell-line essentiality. Adjust after inspecting the
+  # actual category strings in viability.csv.gz (see the overview notebook).
+  LETHAL_LABELS: ["lethal", "homozygous - lethal"]
+  SUBVIABLE_LABELS: ["subviable", "homozygous - subviable"]
+  VIABLE_LABELS: ["viable", "homozygous - viable"]
+  SIGNIFICANCE_P: 0.0001            # IMPC portal genotype->phenotype significance threshold
+
+# Mito / mt-aaRS validation panel (human symbols; map to mouse orthologs before
+# querying IMPC). Mirrors the project's flagship genes so IMPC phenotypes for the
+# panel can be pulled directly.
+GENE_PANEL:
+  FLAGSHIP: "RARS2"
+  MT_AARS: ["RARS2", "YARS2", "FARS2", "EARS2", "NARS2", "VARS2", "TARS2", "SARS2", "PARS2", "MARS2"]
