@@ -1,0 +1,381 @@
+symbol,uniprot,class,compartment,interpro,entry_type,domain_name,category,start,end,length_aa
+AARS1,P49588,II,cytosolic,IPR023033,family,"Alanine-tRNA ligase, eukaryota/bacteria",other,1,963,963
+AARS1,P49588,II,cytosolic,IPR002318,family,"Alanine-tRNA ligase, class IIc",catalytic,4,960,957
+AARS1,P49588,II,cytosolic,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,4,258,255
+AARS1,P49588,II,cytosolic,IPR018165,domain,"Alanyl-tRNA synthetase, class IIc, core domain",catalytic,5,766,762
+AARS1,P49588,II,cytosolic,IPR018164,domain,"Alanyl-tRNA synthetase, class IIc, N-terminal",appended_editing,9,596,588
+AARS1,P49588,II,cytosolic,IPR018162,homologous_superfamily,"Alanine-tRNA ligase, class IIc, anti-codon-binding domain superfamily",anticodon,259,458,200
+AARS1,P49588,II,cytosolic,IPR009000,homologous_superfamily,"Translation protein, beta-barrel domain superfamily",appended_editing,515,593,79
+AARS1,P49588,II,cytosolic,IPR018163,homologous_superfamily,"Threonyl/alanyl tRNA synthetase, class II-like, putative editing domain superfamily",appended_editing,597,760,164
+AARS1,P49588,II,cytosolic,IPR012947,domain,"Threonyl/alanyl tRNA synthetase, SAD",appended_editing,694,753,60
+AARS1,P49588,II,cytosolic,IPR003156,domain,DHHA1 domain,appended_editing,855,959,105
+AARS2,Q5JTZ9,II,mitochondrial,IPR002318,family,"Alanine-tRNA ligase, class IIc",catalytic,34,981,948
+AARS2,Q5JTZ9,II,mitochondrial,IPR018165,domain,"Alanyl-tRNA synthetase, class IIc, core domain",catalytic,37,792,756
+AARS2,Q5JTZ9,II,mitochondrial,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,37,284,248
+AARS2,Q5JTZ9,II,mitochondrial,IPR023033,family,"Alanine-tRNA ligase, eukaryota/bacteria",other,38,985,948
+AARS2,Q5JTZ9,II,mitochondrial,IPR018164,domain,"Alanyl-tRNA synthetase, class IIc, N-terminal",appended_editing,42,623,582
+AARS2,Q5JTZ9,II,mitochondrial,IPR018162,homologous_superfamily,"Alanine-tRNA ligase, class IIc, anti-codon-binding domain superfamily",anticodon,285,493,209
+AARS2,Q5JTZ9,II,mitochondrial,IPR009000,homologous_superfamily,"Translation protein, beta-barrel domain superfamily",appended_editing,545,620,76
+AARS2,Q5JTZ9,II,mitochondrial,IPR018163,homologous_superfamily,"Threonyl/alanyl tRNA synthetase, class II-like, putative editing domain superfamily",appended_editing,620,796,177
+AARS2,Q5JTZ9,II,mitochondrial,IPR012947,domain,"Threonyl/alanyl tRNA synthetase, SAD",appended_editing,721,779,59
+CARS1,P49589,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,14,445,432
+CARS1,P49589,I,cytosolic,IPR024909,family,Cysteinyl-tRNA synthetase/mycothiol ligase,other,15,651,637
+CARS1,P49589,I,cytosolic,IPR015803,family,Cysteine-tRNA ligase,other,29,640,612
+CARS1,P49589,I,cytosolic,IPR032678,domain,"tRNA synthetases class I, catalytic domain",catalytic,30,452,423
+CARS1,P49589,I,cytosolic,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,487,634,148
+CARS2,Q9HA77,I,mitochondrial,IPR024909,family,Cysteinyl-tRNA synthetase/mycothiol ligase,other,39,560,522
+CARS2,Q9HA77,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,39,356,318
+CARS2,Q9HA77,I,mitochondrial,IPR015803,family,Cysteine-tRNA ligase,other,52,552,501
+CARS2,Q9HA77,I,mitochondrial,IPR032678,domain,"tRNA synthetases class I, catalytic domain",catalytic,53,364,312
+CARS2,Q9HA77,I,mitochondrial,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,386,550,165
+DARS1,P14868,II,cytosolic,IPR004523,family,"Aspartate-tRNA synthetase, type 2",other,6,501,496
+DARS1,P14868,II,cytosolic,IPR012340,homologous_superfamily,"Nucleic acid-binding, OB-fold",anticodon,21,152,132
+DARS1,P14868,II,cytosolic,IPR004365,domain,"OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",anticodon,60,145,86
+DARS1,P14868,II,cytosolic,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,153,501,349
+DARS1,P14868,II,cytosolic,IPR004364,domain,"Aminoacyl-tRNA synthetase, class II (D/K/N)",catalytic,175,495,321
+DARS1,P14868,II,cytosolic,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,196,501,306
+DARS1,P14868,II,cytosolic,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,246,258,13
+DARS1,P14868,II,cytosolic,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,263,276,14
+DARS1,P14868,II,cytosolic,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,416,432,17
+DARS1,P14868,II,cytosolic,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,456,470,15
+DARS2,Q6PI48,II,mitochondrial,IPR012340,homologous_superfamily,"Nucleic acid-binding, OB-fold",anticodon,40,155,116
+DARS2,Q6PI48,II,mitochondrial,IPR004524,family,"Aspartate-tRNA ligase, type 1",other,49,635,587
+DARS2,Q6PI48,II,mitochondrial,IPR047089,domain,"Aspartate-tRNA ligase, type 1, anticodon recognition domain",anticodon,50,183,134
+DARS2,Q6PI48,II,mitochondrial,IPR004365,domain,"OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",anticodon,66,149,84
+DARS2,Q6PI48,II,mitochondrial,IPR004364,domain,"Aminoacyl-tRNA synthetase, class II (D/K/N)",catalytic,167,606,440
+DARS2,Q6PI48,II,mitochondrial,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,168,625,458
+DARS2,Q6PI48,II,mitochondrial,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,187,618,432
+DARS2,Q6PI48,II,mitochondrial,IPR047090,domain,"Aspartate-tRNA ligase, type 1, core domain",other,187,609,423
+DARS2,Q6PI48,II,mitochondrial,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,239,251,13
+DARS2,Q6PI48,II,mitochondrial,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,256,269,14
+DARS2,Q6PI48,II,mitochondrial,IPR004115,homologous_superfamily,GAD-like domain superfamily,appended_editing,320,471,152
+DARS2,Q6PI48,II,mitochondrial,IPR029351,domain,GAD domain,appended_editing,357,452,96
+DARS2,Q6PI48,II,mitochondrial,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,527,543,17
+DARS2,Q6PI48,II,mitochondrial,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,568,582,15
+EARS2,Q5JPH6,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,30,362,333
+EARS2,Q5JPH6,I,mitochondrial,IPR049940,family,Glutamyl-Q tRNA(Asp) synthetase/Glutamate--tRNA ligase,other,31,520,490
+EARS2,Q5JPH6,I,mitochondrial,IPR004527,family,"Glutamate-tRNA ligase, bacterial/mitochondrial",other,36,521,486
+EARS2,Q5JPH6,I,mitochondrial,IPR033910,domain,Glutamyl-tRNA synthetase,other,36,361,326
+EARS2,Q5JPH6,I,mitochondrial,IPR020058,domain,"Glutamyl/glutaminyl-tRNA synthetase, class Ib, catalytic domain",catalytic,37,351,315
+EARS2,Q5JPH6,I,mitochondrial,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,40,52,13
+EARS2,Q5JPH6,I,mitochondrial,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,43,54,12
+EARS2,Q5JPH6,I,mitochondrial,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,54,65,12
+EARS2,Q5JPH6,I,mitochondrial,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,69,82,14
+EARS2,Q5JPH6,I,mitochondrial,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,226,236,11
+EARS2,Q5JPH6,I,mitochondrial,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,242,250,9
+EARS2,Q5JPH6,I,mitochondrial,IPR008925,homologous_superfamily,"Aminoacyl-tRNA synthetase, class I, anticodon-binding superfamily",anticodon,329,519,191
+EARS2,Q5JPH6,I,mitochondrial,IPR045462,domain,"Aminoacyl-tRNA synthetase, class I, anticodon-binding",anticodon,392,520,129
+EARS2,Q5JPH6,I,mitochondrial,IPR020751,homologous_superfamily,"Aminoacyl-tRNA synthetase, class I, anticodon-binding domain, subdomain 2",anticodon,432,523,92
+EPRS1,P07814,I+II,cytosolic,IPR036282,homologous_superfamily,"Glutathione S-transferase, C-terminal domain superfamily",appended_editing,51,162,112
+EPRS1,P07814,I+II,cytosolic,IPR004526,family,"Glutamyl-tRNA synthetase, archaeal/eukaryotic cytosolic",other,77,691,615
+EPRS1,P07814,I+II,cytosolic,IPR053836,domain,"Nuclear-export cofactor Arc1-like, N-terminal domain",appended_editing,92,155,64
+EPRS1,P07814,I+II,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,172,507,336
+EPRS1,P07814,I+II,cytosolic,IPR020058,domain,"Glutamyl/glutaminyl-tRNA synthetase, class Ib, catalytic domain",catalytic,197,501,305
+EPRS1,P07814,I+II,cytosolic,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,201,213,13
+EPRS1,P07814,I+II,cytosolic,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,204,215,12
+EPRS1,P07814,I+II,cytosolic,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,215,226,12
+EPRS1,P07814,I+II,cytosolic,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,230,243,14
+EPRS1,P07814,I+II,cytosolic,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,375,385,11
+EPRS1,P07814,I+II,cytosolic,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,391,399,9
+EPRS1,P07814,I+II,cytosolic,IPR020059,domain,"Glutamyl/glutaminyl-tRNA synthetase, class Ib, anti-codon binding domain",anticodon,504,594,91
+EPRS1,P07814,I+II,cytosolic,IPR011035,homologous_superfamily,"Large ribosomal subunit protein bL25/Gln-tRNA synthetase, anti-codon-binding domain superfamily",anticodon,504,707,204
+EPRS1,P07814,I+II,cytosolic,IPR020056,homologous_superfamily,"Large ribosomal subunit protein bL25/Gln-tRNA synthetase, N-terminal",appended_editing,513,614,102
+EPRS1,P07814,I+II,cytosolic,IPR004499,family,"Proline-tRNA ligase, class IIa, archaeal-type",catalytic,585,1512,928
+EPRS1,P07814,I+II,cytosolic,IPR049437,domain,"tRNA synthetases class I (E and Q), anti-codon binding domain",anticodon,606,681,76
+EPRS1,P07814,I+II,cytosolic,IPR020056,homologous_superfamily,"Large ribosomal subunit protein bL25/Gln-tRNA synthetase, N-terminal",appended_editing,615,690,76
+EPRS1,P07814,I+II,cytosolic,IPR000738,domain,WHEP-TRS domain,appended_editing,749,810,62
+EPRS1,P07814,I+II,cytosolic,IPR009068,homologous_superfamily,"uS15/NS1, RNA-binding domain superfamily",appended_editing,752,805,54
+EPRS1,P07814,I+II,cytosolic,IPR000738,domain,WHEP-TRS domain,appended_editing,822,888,67
+EPRS1,P07814,I+II,cytosolic,IPR009068,homologous_superfamily,"uS15/NS1, RNA-binding domain superfamily",appended_editing,824,878,55
+EPRS1,P07814,I+II,cytosolic,IPR000738,domain,WHEP-TRS domain,appended_editing,900,966,67
+EPRS1,P07814,I+II,cytosolic,IPR009068,homologous_superfamily,"uS15/NS1, RNA-binding domain superfamily",appended_editing,904,955,52
+EPRS1,P07814,I+II,cytosolic,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,1016,1296,281
+EPRS1,P07814,I+II,cytosolic,IPR033721,domain,"Prolyl-tRNA synthetase, catalytic domain",catalytic,1023,1286,264
+EPRS1,P07814,I+II,cytosolic,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,1056,1296,241
+EPRS1,P07814,I+II,cytosolic,IPR002314,domain,"Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",catalytic,1113,1284,172
+EPRS1,P07814,I+II,cytosolic,IPR036621,homologous_superfamily,Anticodon-binding domain superfamily,anticodon,1297,1421,125
+EPRS1,P07814,I+II,cytosolic,IPR004154,domain,Anticodon-binding,anticodon,1303,1403,101
+EPRS1,P07814,I+II,cytosolic,IPR017449,homologous_superfamily,"Prolyl-tRNA synthetase, class II",catalytic,1424,1512,89
+EPRS1,P07814,I+II,cytosolic,IPR016061,domain,"Proline-tRNA ligase, class II, C-terminal",appended_editing,1430,1512,83
+FARS2,O95363,II,mitochondrial,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,46,353,308
+FARS2,O95363,II,mitochondrial,IPR002319,domain,Phenylalanyl-tRNA synthetase,other,76,198,123
+FARS2,O95363,II,mitochondrial,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,175,356,182
+FARS2,O95363,II,mitochondrial,IPR004530,family,"Phenylalanyl-tRNA synthetase, class IIc, mitochondrial",catalytic,225,446,222
+FARS2,O95363,II,mitochondrial,IPR002319,domain,Phenylalanyl-tRNA synthetase,other,242,343,102
+FARS2,O95363,II,mitochondrial,IPR036690,homologous_superfamily,Ferrodoxin-fold anticodon-binding domain superfamily,anticodon,353,450,98
+FARS2,O95363,II,mitochondrial,IPR005121,domain,Ferrodoxin-fold anticodon-binding domain,anticodon,358,450,93
+FARSA,Q9Y285,II,cytosolic,IPR040724,domain,"PheRS, DNA binding domain 1",appended_editing,3,61,59
+FARSA,Q9Y285,II,cytosolic,IPR036390,homologous_superfamily,Winged helix DNA-binding domain superfamily,appended_editing,9,88,80
+FARSA,Q9Y285,II,cytosolic,IPR040725,domain,"PheRS, DNA binding domain 3",appended_editing,75,131,57
+FARSA,Q9Y285,II,cytosolic,IPR040586,domain,PheRS DNA binding domain 2,appended_editing,134,165,32
+FARSA,Q9Y285,II,cytosolic,IPR004529,family,"Phenylalanyl-tRNA synthetase, class IIc, alpha subunit",catalytic,164,483,320
+FARSA,Q9Y285,II,cytosolic,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,176,508,333
+FARSA,Q9Y285,II,cytosolic,IPR002319,domain,Phenylalanyl-tRNA synthetase,other,210,483,274
+FARSA,Q9Y285,II,cytosolic,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,229,502,274
+FARSB,Q9NSD9,II,cytosolic,IPR004531,family,"Phenylalanyl-tRNA synthetase, class IIc, beta subunit, archaeal/eukaryotic type",catalytic,1,588,588
+FARSB,Q9NSD9,II,cytosolic,IPR045060,family,"Phenylalanine-tRNA ligase, class IIc, beta subunit",catalytic,1,589,589
+FARSB,Q9NSD9,II,cytosolic,IPR040659,domain,"Phenylalanine--tRNA ligase beta subunit, B1 domain",other,1,90,90
+FARSB,Q9NSD9,II,cytosolic,IPR009061,homologous_superfamily,Putative DNA-binding domain superfamily,appended_editing,5,85,81
+FARSB,Q9NSD9,II,cytosolic,IPR020825,homologous_superfamily,"Phenylalanyl-tRNA synthetase-like, B3/B4",anticodon,97,303,207
+FARSB,Q9NSD9,II,cytosolic,IPR005146,domain,B3/B4 tRNA-binding domain,anticodon,117,279,163
+FARSB,Q9NSD9,II,cytosolic,IPR005147,domain,"tRNA synthetase, B5-domain",anticodon,302,379,78
+FARSB,Q9NSD9,II,cytosolic,IPR009061,homologous_superfamily,Putative DNA-binding domain superfamily,appended_editing,305,378,74
+FARSB,Q9NSD9,II,cytosolic,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,371,589,219
+FARSB,Q9NSD9,II,cytosolic,IPR041616,domain,"Phenylalanyl tRNA synthetase beta chain, core domain",other,377,588,212
+GARS1,P41250,II,dual,IPR000738,domain,WHEP-TRS domain,appended_editing,63,122,60
+GARS1,P41250,II,dual,IPR027031,family,Glycyl-tRNA synthetase/DNA polymerase subunit gamma-2,other,65,730,666
+GARS1,P41250,II,dual,IPR009068,homologous_superfamily,"uS15/NS1, RNA-binding domain superfamily",appended_editing,70,105,36
+GARS1,P41250,II,dual,IPR002315,family,Glycyl-tRNA synthetase,other,121,708,588
+GARS1,P41250,II,dual,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,121,618,498
+GARS1,P41250,II,dual,IPR033731,domain,Glycyl-tRNA synthetase-like core domain,other,124,470,347
+GARS1,P41250,II,dual,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,262,608,347
+GARS1,P41250,II,dual,IPR002314,domain,"Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",catalytic,295,369,75
+GARS1,P41250,II,dual,IPR036621,homologous_superfamily,Anticodon-binding domain superfamily,anticodon,613,730,118
+GARS1,P41250,II,dual,IPR004154,domain,Anticodon-binding,anticodon,615,708,94
+HARS1,P12081,II,cytosolic,IPR000738,domain,WHEP-TRS domain,appended_editing,3,60,58
+HARS1,P12081,II,cytosolic,IPR009068,homologous_superfamily,"uS15/NS1, RNA-binding domain superfamily",appended_editing,5,57,53
+HARS1,P12081,II,cytosolic,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,37,393,357
+HARS1,P12081,II,cytosolic,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,48,404,357
+HARS1,P12081,II,cytosolic,IPR015807,family,Histidine-tRNA ligase,other,54,500,447
+HARS1,P12081,II,cytosolic,IPR004516,family,Histidine-tRNA ligase/ATP phosphoribosyltransferase regulatory subunit,other,55,500,446
+HARS1,P12081,II,cytosolic,IPR041715,domain,Class II Histidinyl-tRNA synthetase (HisRS)-like catalytic core domain,catalytic,61,394,334
+HARS1,P12081,II,cytosolic,IPR036621,homologous_superfamily,Anticodon-binding domain superfamily,anticodon,405,506,102
+HARS1,P12081,II,cytosolic,IPR033656,domain,Histidyl-anticodon-binding,anticodon,408,499,92
+HARS1,P12081,II,cytosolic,IPR004154,domain,Anticodon-binding,anticodon,410,500,91
+HARS2,P49590,II,mitochondrial,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,45,405,361
+HARS2,P49590,II,mitochondrial,IPR004516,family,Histidine-tRNA ligase/ATP phosphoribosyltransferase regulatory subunit,other,57,501,445
+HARS2,P49590,II,mitochondrial,IPR015807,family,Histidine-tRNA ligase,other,58,491,434
+HARS2,P49590,II,mitochondrial,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,62,417,356
+HARS2,P49590,II,mitochondrial,IPR041715,domain,Class II Histidinyl-tRNA synthetase (HisRS)-like catalytic core domain,catalytic,62,395,334
+HARS2,P49590,II,mitochondrial,IPR036621,homologous_superfamily,Anticodon-binding domain superfamily,anticodon,406,506,101
+HARS2,P49590,II,mitochondrial,IPR033656,domain,Histidyl-anticodon-binding,anticodon,409,500,92
+HARS2,P49590,II,mitochondrial,IPR004154,domain,Anticodon-binding,anticodon,411,502,92
+IARS1,P41252,I,cytosolic,IPR023586,family,"Isoleucine-tRNA ligase, type 2",other,2,1070,1069
+IARS1,P41252,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,2,212,211
+IARS1,P41252,I,cytosolic,IPR002301,family,Isoleucine-tRNA ligase,other,5,862,858
+IARS1,P41252,I,cytosolic,IPR002300,domain,"Aminoacyl-tRNA synthetase, class Ia",catalytic,17,638,622
+IARS1,P41252,I,cytosolic,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,48,59,12
+IARS1,P41252,I,cytosolic,IPR009008,homologous_superfamily,"Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",appended_editing,199,397,199
+IARS1,P41252,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,360,639,280
+IARS1,P41252,I,cytosolic,IPR033709,domain,"Isoleucyl tRNA synthetase type 2, anticodon-binding domain",anticodon,640,833,194
+IARS1,P41252,I,cytosolic,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,655,910,256
+IARS1,P41252,I,cytosolic,IPR013155,domain,"Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",anticodon,693,849,157
+IARS1,P41252,I,cytosolic,IPR057033,domain,"Isoleucine--tRNA ligase, cytoplasmic, ubiquitin-like domain",other,1077,1160,84
+IARS1,P41252,I,cytosolic,IPR057033,domain,"Isoleucine--tRNA ligase, cytoplasmic, ubiquitin-like domain",other,1169,1259,91
+IARS2,Q9NSE4,I,mitochondrial,IPR050081,family,Isoleucine--tRNA ligase,other,50,1011,962
+IARS2,Q9NSE4,I,mitochondrial,IPR023585,family,"Isoleucine-tRNA ligase, type 1",other,58,1010,953
+IARS2,Q9NSE4,I,mitochondrial,IPR002301,family,Isoleucine-tRNA ligase,other,83,872,790
+IARS2,Q9NSE4,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,98,257,160
+IARS2,Q9NSE4,I,mitochondrial,IPR002300,domain,"Aminoacyl-tRNA synthetase, class Ia",catalytic,99,710,612
+IARS2,Q9NSE4,I,mitochondrial,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,116,127,12
+IARS2,Q9NSE4,I,mitochondrial,IPR009008,homologous_superfamily,"Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",appended_editing,258,468,211
+IARS2,Q9NSE4,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,586,708,123
+IARS2,Q9NSE4,I,mitochondrial,IPR033708,domain,"Isoleucyl tRNA synthetase type 1, anticodon-binding domain",anticodon,711,890,180
+IARS2,Q9NSE4,I,mitochondrial,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,725,1010,286
+IARS2,Q9NSE4,I,mitochondrial,IPR013155,domain,"Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",anticodon,756,879,124
+IARS2,Q9NSE4,I,mitochondrial,IPR010663,domain,"Zinc finger, FPG/IleRS-type",appended_editing,985,1008,24
+KARS1,Q15046,II,dual,IPR034762,family,"Bacterial/eukaryotic lysine-tRNA ligase, class II",catalytic,24,585,562
+KARS1,Q15046,II,dual,IPR012340,homologous_superfamily,"Nucleic acid-binding, OB-fold",anticodon,71,215,145
+KARS1,Q15046,II,dual,IPR002313,family,"Lysine-tRNA ligase, class II",catalytic,73,576,504
+KARS1,Q15046,II,dual,IPR044136,domain,"Lysine-tRNA ligase, class II, N-terminal",appended_editing,125,234,110
+KARS1,Q15046,II,dual,IPR004365,domain,"OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",anticodon,127,206,80
+KARS1,Q15046,II,dual,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,218,595,378
+KARS1,Q15046,II,dual,IPR004364,domain,"Aminoacyl-tRNA synthetase, class II (D/K/N)",catalytic,222,573,352
+KARS1,Q15046,II,dual,IPR018149,domain,"Lysyl-tRNA synthetase, class II, C-terminal",appended_editing,237,575,339
+KARS1,Q15046,II,dual,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,244,575,332
+LARS1,Q9P2J5,I,cytosolic,IPR004493,family,"Leucyl-tRNA synthetase, class Ia, archaeal/eukaryotic cytosolic",catalytic,1,1062,1062
+LARS1,Q9P2J5,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,16,752,737
+LARS1,Q9P2J5,I,cytosolic,IPR002300,domain,"Aminoacyl-tRNA synthetase, class Ia",catalytic,20,103,84
+LARS1,Q9P2J5,I,cytosolic,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,53,64,12
+LARS1,Q9P2J5,I,cytosolic,IPR002300,domain,"Aminoacyl-tRNA synthetase, class Ia",catalytic,188,755,568
+LARS1,Q9P2J5,I,cytosolic,IPR009008,homologous_superfamily,"Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",appended_editing,260,517,258
+LARS1,Q9P2J5,I,cytosolic,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,765,989,225
+LARS1,Q9P2J5,I,cytosolic,IPR013155,domain,"Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",anticodon,794,907,114
+LARS1,Q9P2J5,I,cytosolic,IPR055416,domain,"Leucine--tRNA ligase, RagD-binding domain",other,940,1013,74
+LARS1,Q9P2J5,I,cytosolic,IPR054509,domain,"Leucine--tRNA ligase, ubiquitin-like domain",other,1064,1175,112
+LARS2,Q15031,I,mitochondrial,IPR002302,family,Leucine-tRNA ligase,other,38,901,864
+LARS2,Q15031,I,mitochondrial,IPR002300,domain,"Aminoacyl-tRNA synthetase, class Ia",catalytic,61,257,197
+LARS2,Q15031,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,81,275,195
+LARS2,Q15031,I,mitochondrial,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,91,102,12
+LARS2,Q15031,I,mitochondrial,IPR025709,domain,"Leucyl-tRNA synthetase, editing domain",appended_editing,271,330,60
+LARS2,Q15031,I,mitochondrial,IPR009008,homologous_superfamily,"Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",appended_editing,277,434,158
+LARS2,Q15031,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,414,605,192
+LARS2,Q15031,I,mitochondrial,IPR002300,domain,"Aminoacyl-tRNA synthetase, class Ia",catalytic,444,600,157
+LARS2,Q15031,I,mitochondrial,IPR002300,domain,"Aminoacyl-tRNA synthetase, class Ia",catalytic,638,678,41
+LARS2,Q15031,I,mitochondrial,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,685,855,171
+LARS2,Q15031,I,mitochondrial,IPR013155,domain,"Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",anticodon,727,852,126
+MARS1,P56192,I,cytosolic,IPR041598,domain,"Methionine--tRNA ligase, N-terminal",appended_editing,1,74,74
+MARS1,P56192,I,cytosolic,IPR036249,homologous_superfamily,Thioredoxin-like superfamily,other,1,203,203
+MARS1,P56192,I,cytosolic,IPR023458,family,"Methionine-tRNA ligase, type 1",other,27,895,869
+MARS1,P56192,I,cytosolic,IPR010987,domain,"Glutathione S-transferase, C-terminal-like",appended_editing,74,198,125
+MARS1,P56192,I,cytosolic,IPR036282,homologous_superfamily,"Glutathione S-transferase, C-terminal domain superfamily",appended_editing,80,188,109
+MARS1,P56192,I,cytosolic,IPR004046,domain,"Glutathione S-transferase, C-terminal",appended_editing,111,180,70
+MARS1,P56192,I,cytosolic,IPR033911,domain,Methioninyl-tRNA synthetase core domain,other,265,633,369
+MARS1,P56192,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,265,646,382
+MARS1,P56192,I,cytosolic,IPR015413,domain,Methionyl/Leucyl tRNA synthetase,other,266,657,392
+MARS1,P56192,I,cytosolic,IPR014758,family,Methionyl-tRNA synthetase,other,267,806,540
+MARS1,P56192,I,cytosolic,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,273,284,12
+MARS1,P56192,I,cytosolic,IPR029038,homologous_superfamily,"Methionyl-tRNA synthetase, Zn-domain",other,401,435,35
+MARS1,P56192,I,cytosolic,IPR041872,domain,"Methionyl-tRNA synthetase, anticodon-binding domain",anticodon,642,821,180
+MARS1,P56192,I,cytosolic,IPR033911,domain,Methioninyl-tRNA synthetase core domain,other,645,656,12
+MARS1,P56192,I,cytosolic,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,650,818,169
+MARS1,P56192,I,cytosolic,IPR000738,domain,WHEP-TRS domain,appended_editing,841,900,60
+MARS1,P56192,I,cytosolic,IPR009068,homologous_superfamily,"uS15/NS1, RNA-binding domain superfamily",appended_editing,842,894,53
+MARS2,Q96GW9,I,mitochondrial,IPR023457,family,"Methionine-tRNA synthetase, type 2",other,44,581,538
+MARS2,Q96GW9,I,mitochondrial,IPR033911,domain,Methioninyl-tRNA synthetase core domain,other,44,386,343
+MARS2,Q96GW9,I,mitochondrial,IPR014758,family,Methionyl-tRNA synthetase,other,46,545,500
+MARS2,Q96GW9,I,mitochondrial,IPR015413,domain,Methionyl/Leucyl tRNA synthetase,other,46,410,365
+MARS2,Q96GW9,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,46,379,334
+MARS2,Q96GW9,I,mitochondrial,IPR041872,domain,"Methionyl-tRNA synthetase, anticodon-binding domain",anticodon,395,542,148
+MARS2,Q96GW9,I,mitochondrial,IPR033911,domain,Methioninyl-tRNA synthetase core domain,other,398,409,12
+MARS2,Q96GW9,I,mitochondrial,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,399,579,181
+NARS1,O43776,II,cytosolic,IPR048952,domain,"Asparagine--tRNA ligase, N-terminal domain",appended_editing,21,110,90
+NARS1,O43776,II,cytosolic,IPR012340,homologous_superfamily,"Nucleic acid-binding, OB-fold",anticodon,93,214,122
+NARS1,O43776,II,cytosolic,IPR004522,family,Asparagine-tRNA ligase,other,124,547,424
+NARS1,O43776,II,cytosolic,IPR004365,domain,"OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",anticodon,128,207,80
+NARS1,O43776,II,cytosolic,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,219,548,330
+NARS1,O43776,II,cytosolic,IPR004364,domain,"Aminoacyl-tRNA synthetase, class II (D/K/N)",catalytic,226,541,316
+NARS1,O43776,II,cytosolic,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,249,540,292
+NARS1,O43776,II,cytosolic,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,296,308,13
+NARS1,O43776,II,cytosolic,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,312,325,14
+NARS1,O43776,II,cytosolic,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,463,479,17
+NARS1,O43776,II,cytosolic,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,503,517,15
+NARS2,Q96I59,II,mitochondrial,IPR012340,homologous_superfamily,"Nucleic acid-binding, OB-fold",anticodon,18,124,107
+NARS2,Q96I59,II,mitochondrial,IPR004522,family,Asparagine-tRNA ligase,other,26,477,452
+NARS2,Q96I59,II,mitochondrial,IPR004365,domain,"OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",anticodon,44,118,75
+NARS2,Q96I59,II,mitochondrial,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,129,476,348
+NARS2,Q96I59,II,mitochondrial,IPR004364,domain,"Aminoacyl-tRNA synthetase, class II (D/K/N)",catalytic,138,470,333
+NARS2,Q96I59,II,mitochondrial,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,156,467,312
+NARS2,Q96I59,II,mitochondrial,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,217,229,13
+NARS2,Q96I59,II,mitochondrial,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,233,246,14
+NARS2,Q96I59,II,mitochondrial,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,393,409,17
+NARS2,Q96I59,II,mitochondrial,IPR002312,family,"Aspartyl/Asparaginyl-tRNA synthetase, class IIb",catalytic,432,446,15
+PARS2,Q7L3T8,II,mitochondrial,IPR050062,family,Proline-tRNA synthetase,other,41,469,429
+PARS2,Q7L3T8,II,mitochondrial,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,54,376,323
+PARS2,Q7L3T8,II,mitochondrial,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,59,373,315
+PARS2,Q7L3T8,II,mitochondrial,IPR033730,domain,Prokaryote proline-tRNA ligase core domain,other,65,354,290
+PARS2,Q7L3T8,II,mitochondrial,IPR002316,family,"Proline-tRNA ligase, class IIa",catalytic,116,134,19
+PARS2,Q7L3T8,II,mitochondrial,IPR002314,domain,"Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",catalytic,144,353,210
+PARS2,Q7L3T8,II,mitochondrial,IPR002316,family,"Proline-tRNA ligase, class IIa",catalytic,152,163,12
+PARS2,Q7L3T8,II,mitochondrial,IPR002316,family,"Proline-tRNA ligase, class IIa",catalytic,183,191,9
+PARS2,Q7L3T8,II,mitochondrial,IPR002316,family,"Proline-tRNA ligase, class IIa",catalytic,193,204,12
+PARS2,Q7L3T8,II,mitochondrial,IPR036621,homologous_superfamily,Anticodon-binding domain superfamily,anticodon,358,474,117
+PARS2,Q7L3T8,II,mitochondrial,IPR004154,domain,Anticodon-binding,anticodon,371,443,73
+QARS1,P47897,I,cytosolic,IPR042558,homologous_superfamily,"Glutaminyl-tRNA synthetase, class Ib, non-specific RNA-binding domain, N-terminal, subdomain 1",appended_editing,4,115,112
+QARS1,P47897,I,cytosolic,IPR007639,domain,"Glutaminyl-tRNA synthetase, class Ib, non-specific RNA-binding domain, N-terminal",appended_editing,7,162,156
+QARS1,P47897,I,cytosolic,IPR050132,family,Glutamine/Glutamate--tRNA Ligase,other,12,771,760
+QARS1,P47897,I,cytosolic,IPR042559,homologous_superfamily,"Glutaminyl-tRNA synthetase, class Ib, non-specific RNA-binding domain, N-terminal, subdomain 2",appended_editing,117,185,69
+QARS1,P47897,I,cytosolic,IPR007638,domain,"Glutaminyl-tRNA synthetase, class Ib, non-specific RNA-binding domain 2",catalytic,165,254,90
+QARS1,P47897,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,222,568,347
+QARS1,P47897,I,cytosolic,IPR020058,domain,"Glutamyl/glutaminyl-tRNA synthetase, class Ib, catalytic domain",catalytic,263,562,300
+QARS1,P47897,I,cytosolic,IPR004514,family,Glutamine-tRNA synthetase,other,264,771,508
+QARS1,P47897,I,cytosolic,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,267,279,13
+QARS1,P47897,I,cytosolic,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,270,281,12
+QARS1,P47897,I,cytosolic,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,281,292,12
+QARS1,P47897,I,cytosolic,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,296,309,14
+QARS1,P47897,I,cytosolic,IPR000924,family,Glutamyl/glutaminyl-tRNA synthetase,other,436,446,11
+QARS1,P47897,I,cytosolic,IPR020059,domain,"Glutamyl/glutaminyl-tRNA synthetase, class Ib, anti-codon binding domain",anticodon,565,665,101
+QARS1,P47897,I,cytosolic,IPR011035,homologous_superfamily,"Large ribosomal subunit protein bL25/Gln-tRNA synthetase, anti-codon-binding domain superfamily",anticodon,565,771,207
+QARS1,P47897,I,cytosolic,IPR020056,homologous_superfamily,"Large ribosomal subunit protein bL25/Gln-tRNA synthetase, N-terminal",appended_editing,569,682,114
+QARS1,P47897,I,cytosolic,IPR049437,domain,"tRNA synthetases class I (E and Q), anti-codon binding domain",anticodon,677,752,76
+QARS1,P47897,I,cytosolic,IPR020056,homologous_superfamily,"Large ribosomal subunit protein bL25/Gln-tRNA synthetase, N-terminal",appended_editing,683,770,88
+RARS1,P54136,I,cytosolic,IPR036695,homologous_superfamily,Arginyl tRNA synthetase N-terminal domain superfamily,appended_editing,51,182,132
+RARS1,P54136,I,cytosolic,IPR001278,family,Arginine-tRNA ligase,other,74,660,587
+RARS1,P54136,I,cytosolic,IPR005148,domain,Arginyl tRNA synthetase N-terminal domain,appended_editing,78,166,89
+RARS1,P54136,I,cytosolic,IPR035684,domain,"Arginyl-tRNA synthetase, catalytic core domain",catalytic,174,520,347
+RARS1,P54136,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,186,526,341
+RARS1,P54136,I,cytosolic,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,201,212,12
+RARS1,P54136,I,cytosolic,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,528,660,133
+RARS1,P54136,I,cytosolic,IPR008909,domain,DALR anticodon binding,anticodon,534,660,127
+RARS2,Q5T160,I,mitochondrial,IPR036695,homologous_superfamily,Arginyl tRNA synthetase N-terminal domain superfamily,appended_editing,4,113,110
+RARS2,Q5T160,I,mitochondrial,IPR001278,family,Arginine-tRNA ligase,other,6,578,573
+RARS2,Q5T160,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,122,455,334
+RARS2,Q5T160,I,mitochondrial,IPR035684,domain,"Arginyl-tRNA synthetase, catalytic core domain",catalytic,123,449,327
+RARS2,Q5T160,I,mitochondrial,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,134,145,12
+RARS2,Q5T160,I,mitochondrial,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,458,578,121
+RARS2,Q5T160,I,mitochondrial,IPR008909,domain,DALR anticodon binding,anticodon,463,578,116
+SARS1,P49591,II,cytosolic,IPR042103,homologous_superfamily,"Serine-tRNA synthetase, type1, N-terminal domain superfamily",appended_editing,1,136,136
+SARS1,P49591,II,cytosolic,IPR015866,domain,"Serine-tRNA synthetase, type1, N-terminal",appended_editing,2,76,75
+SARS1,P49591,II,cytosolic,IPR002317,family,"Serine-tRNA ligase, type1",other,3,475,473
+SARS1,P49591,II,cytosolic,IPR010978,homologous_superfamily,"Class I and II aminoacyl-tRNA synthetase, tRNA-binding arm",anticodon,3,144,142
+SARS1,P49591,II,cytosolic,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,137,476,340
+SARS1,P49591,II,cytosolic,IPR033729,domain,Serine-tRNA ligase catalytic core domain,catalytic,152,460,309
+SARS1,P49591,II,cytosolic,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,203,453,251
+SARS1,P49591,II,cytosolic,IPR002314,domain,"Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",catalytic,259,444,186
+SARS2,Q9NP81,II,mitochondrial,IPR002317,family,"Serine-tRNA ligase, type1",other,58,493,436
+SARS2,Q9NP81,II,mitochondrial,IPR010978,homologous_superfamily,"Class I and II aminoacyl-tRNA synthetase, tRNA-binding arm",anticodon,58,179,122
+SARS2,Q9NP81,II,mitochondrial,IPR042103,homologous_superfamily,"Serine-tRNA synthetase, type1, N-terminal domain superfamily",appended_editing,58,171,114
+SARS2,Q9NP81,II,mitochondrial,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,172,490,319
+SARS2,Q9NP81,II,mitochondrial,IPR033729,domain,Serine-tRNA ligase catalytic core domain,catalytic,185,485,301
+SARS2,Q9NP81,II,mitochondrial,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,202,478,277
+SARS2,Q9NP81,II,mitochondrial,IPR002314,domain,"Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",catalytic,292,468,177
+TARS1,P26639,II,cytosolic,IPR004095,domain,TGS,appended_editing,79,143,65
+TARS1,P26639,II,cytosolic,IPR012675,homologous_superfamily,Beta-grasp domain superfamily,other,81,142,62
+TARS1,P26639,II,cytosolic,IPR012676,homologous_superfamily,TGS-like,appended_editing,83,143,61
+TARS1,P26639,II,cytosolic,IPR018163,homologous_superfamily,"Threonyl/alanyl tRNA synthetase, class II-like, putative editing domain superfamily",appended_editing,145,321,177
+TARS1,P26639,II,cytosolic,IPR002320,family,"Threonine-tRNA ligase, class IIa",catalytic,148,710,563
+TARS1,P26639,II,cytosolic,IPR012947,domain,"Threonyl/alanyl tRNA synthetase, SAD",appended_editing,249,298,50
+TARS1,P26639,II,cytosolic,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,304,611,308
+TARS1,P26639,II,cytosolic,IPR033728,domain,Threonine-tRNA ligase catalytic core domain,catalytic,321,618,298
+TARS1,P26639,II,cytosolic,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,347,613,267
+TARS1,P26639,II,cytosolic,IPR002314,domain,"Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",catalytic,399,608,210
+TARS1,P26639,II,cytosolic,IPR036621,homologous_superfamily,Anticodon-binding domain superfamily,anticodon,612,723,112
+TARS1,P26639,II,cytosolic,IPR047246,domain,"Threonine-tRNA ligase, class IIa, anticodon-binding domain",anticodon,618,709,92
+TARS1,P26639,II,cytosolic,IPR004154,domain,Anticodon-binding,anticodon,620,710,91
+TARS2,Q9BW92,II,mitochondrial,IPR004095,domain,TGS,appended_editing,55,121,67
+TARS2,Q9BW92,II,mitochondrial,IPR012675,homologous_superfamily,Beta-grasp domain superfamily,other,59,120,62
+TARS2,Q9BW92,II,mitochondrial,IPR012676,homologous_superfamily,TGS-like,appended_editing,61,122,62
+TARS2,Q9BW92,II,mitochondrial,IPR018163,homologous_superfamily,"Threonyl/alanyl tRNA synthetase, class II-like, putative editing domain superfamily",appended_editing,122,300,179
+TARS2,Q9BW92,II,mitochondrial,IPR002320,family,"Threonine-tRNA ligase, class IIa",catalytic,126,709,584
+TARS2,Q9BW92,II,mitochondrial,IPR012947,domain,"Threonyl/alanyl tRNA synthetase, SAD",appended_editing,228,277,50
+TARS2,Q9BW92,II,mitochondrial,IPR045864,homologous_superfamily,Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL),catalytic,284,606,323
+TARS2,Q9BW92,II,mitochondrial,IPR033728,domain,Threonine-tRNA ligase catalytic core domain,catalytic,300,613,314
+TARS2,Q9BW92,II,mitochondrial,IPR006195,domain,"Aminoacyl-tRNA synthetase, class II",catalytic,328,608,281
+TARS2,Q9BW92,II,mitochondrial,IPR002314,domain,"Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",catalytic,399,602,204
+TARS2,Q9BW92,II,mitochondrial,IPR036621,homologous_superfamily,Anticodon-binding domain superfamily,anticodon,607,718,112
+TARS2,Q9BW92,II,mitochondrial,IPR047246,domain,"Threonine-tRNA ligase, class IIa, anticodon-binding domain",anticodon,613,704,92
+TARS2,Q9BW92,II,mitochondrial,IPR004154,domain,Anticodon-binding,anticodon,615,705,91
+VARS1,P26640,I,cytosolic,IPR036282,homologous_superfamily,"Glutathione S-transferase, C-terminal domain superfamily",appended_editing,87,209,123
+VARS1,P26640,I,cytosolic,IPR010987,domain,"Glutathione S-transferase, C-terminal-like",appended_editing,89,219,131
+VARS1,P26640,I,cytosolic,IPR004046,domain,"Glutathione S-transferase, C-terminal",appended_editing,109,198,90
+VARS1,P26640,I,cytosolic,IPR002303,family,Valine-tRNA ligase,other,277,1261,985
+VARS1,P26640,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,298,510,213
+VARS1,P26640,I,cytosolic,IPR002300,domain,"Aminoacyl-tRNA synthetase, class Ia",catalytic,309,939,631
+VARS1,P26640,I,cytosolic,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,344,355,12
+VARS1,P26640,I,cytosolic,IPR009008,homologous_superfamily,"Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",appended_editing,509,661,153
+VARS1,P26640,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,653,856,204
+VARS1,P26640,I,cytosolic,IPR033705,domain,"Valyl tRNA synthetase, anticodon-binding domain",anticodon,938,1075,138
+VARS1,P26640,I,cytosolic,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,950,1206,257
+VARS1,P26640,I,cytosolic,IPR013155,domain,"Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",anticodon,984,1132,149
+VARS1,P26640,I,cytosolic,IPR037118,homologous_superfamily,"Valyl-tRNA synthetase, tRNA-binding arm superfamily",anticodon,1189,1259,71
+VARS2,Q5ST30,I,mitochondrial,IPR002303,family,Valine-tRNA ligase,other,80,1051,972
+VARS2,Q5ST30,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,102,298,197
+VARS2,Q5ST30,I,mitochondrial,IPR002300,domain,"Aminoacyl-tRNA synthetase, class Ia",catalytic,113,730,618
+VARS2,Q5ST30,I,mitochondrial,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,146,157,12
+VARS2,Q5ST30,I,mitochondrial,IPR009008,homologous_superfamily,"Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",appended_editing,313,462,150
+VARS2,Q5ST30,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,437,659,223
+VARS2,Q5ST30,I,mitochondrial,IPR033705,domain,"Valyl tRNA synthetase, anticodon-binding domain",anticodon,734,868,135
+VARS2,Q5ST30,I,mitochondrial,IPR009080,homologous_superfamily,"Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",anticodon,746,992,247
+VARS2,Q5ST30,I,mitochondrial,IPR013155,domain,"Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",anticodon,779,927,149
+WARS1,P23381,I,cytosolic,IPR000738,domain,WHEP-TRS domain,appended_editing,8,68,61
+WARS1,P23381,I,cytosolic,IPR009068,homologous_superfamily,"uS15/NS1, RNA-binding domain superfamily",appended_editing,9,64,56
+WARS1,P23381,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,76,353,278
+WARS1,P23381,I,cytosolic,IPR002305,family,"Aminoacyl-tRNA synthetase, class Ic",catalytic,152,439,288
+WARS1,P23381,I,cytosolic,IPR002306,family,Tryptophan-tRNA ligase,other,154,465,312
+WARS1,P23381,I,cytosolic,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,164,174,11
+WARS2,Q9UGM6,I,mitochondrial,IPR002305,family,"Aminoacyl-tRNA synthetase, class Ic",catalytic,33,314,282
+WARS2,Q9UGM6,I,mitochondrial,IPR002306,family,Tryptophan-tRNA ligase,other,34,359,326
+WARS2,Q9UGM6,I,mitochondrial,IPR024109,family,"Tryptophan-tRNA ligase, bacterial-type",other,34,360,327
+WARS2,Q9UGM6,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,36,358,323
+WARS2,Q9UGM6,I,mitochondrial,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,43,52,10
+YARS1,P54577,I,cytosolic,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,2,213,212
+YARS1,P54577,I,cytosolic,IPR002307,family,Tyrosine-tRNA ligase,other,9,320,312
+YARS1,P54577,I,cytosolic,IPR002305,family,"Aminoacyl-tRNA synthetase, class Ic",catalytic,32,321,290
+YARS1,P54577,I,cytosolic,IPR012340,homologous_superfamily,"Nucleic acid-binding, OB-fold",anticodon,359,528,170
+YARS1,P54577,I,cytosolic,IPR002547,domain,tRNA-binding domain,anticodon,364,468,105
+YARS2,Q9Y2Z4,I,mitochondrial,IPR014729,homologous_superfamily,Rossmann-like alpha/beta/alpha sandwich fold,catalytic,28,273,246
+YARS2,Q9Y2Z4,I,mitochondrial,IPR024088,family,"Tyrosine-tRNA ligase, bacterial-type",other,32,475,444
+YARS2,Q9Y2Z4,I,mitochondrial,IPR002305,family,"Aminoacyl-tRNA synthetase, class Ic",catalytic,74,374,301
+YARS2,Q9Y2Z4,I,mitochondrial,IPR002307,family,Tyrosine-tRNA ligase,other,74,474,401
+YARS2,Q9Y2Z4,I,mitochondrial,IPR001412,conserved_site,"Aminoacyl-tRNA synthetase, class I, conserved site",catalytic,82,92,11
+YARS2,Q9Y2Z4,I,mitochondrial,IPR036986,homologous_superfamily,RNA-binding S4 domain superfamily,other,377,476,100

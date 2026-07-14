@@ -1,0 +1,668 @@
+[
+  {
+    "symbol": "AARS1",
+    "uniprot": "P49588",
+    "af_id": "AF-P49588-F1",
+    "version": 6,
+    "global_plddt": 90.44,
+    "fraction_plddt": {
+      "very_low": 0.012,
+      "low": 0.032,
+      "confident": 0.265,
+      "very_high": 0.69
+    },
+    "seq_len": 968,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P49588-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P49588-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P49588-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P49588-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "CARS1",
+    "uniprot": "P49589",
+    "af_id": "AF-P49589-F1",
+    "version": 6,
+    "global_plddt": 89.62,
+    "fraction_plddt": {
+      "very_low": 0.015,
+      "low": 0.031,
+      "confident": 0.326,
+      "very_high": 0.628
+    },
+    "seq_len": 748,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P49589-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P49589-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P49589-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P49589-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "DARS1",
+    "uniprot": "P14868",
+    "af_id": "AF-P14868-F1",
+    "version": 6,
+    "global_plddt": 93.31,
+    "fraction_plddt": {
+      "very_low": 0.038,
+      "low": 0.03,
+      "confident": 0.056,
+      "very_high": 0.876
+    },
+    "seq_len": 501,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P14868-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P14868-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P14868-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P14868-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "EPRS1",
+    "uniprot": "P07814",
+    "af_id": "AF-P07814-F1",
+    "version": 6,
+    "global_plddt": 82.94,
+    "fraction_plddt": {
+      "very_low": 0.106,
+      "low": 0.032,
+      "confident": 0.345,
+      "very_high": 0.517
+    },
+    "seq_len": 1512,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P07814-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P07814-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P07814-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P07814-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "FARSA",
+    "uniprot": "Q9Y285",
+    "af_id": "AF-Q9Y285-F1",
+    "version": 6,
+    "global_plddt": 88.06,
+    "fraction_plddt": {
+      "very_low": 0.026,
+      "low": 0.02,
+      "confident": 0.461,
+      "very_high": 0.494
+    },
+    "seq_len": 508,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9Y285-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9Y285-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q9Y285-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q9Y285-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "FARSB",
+    "uniprot": "Q9NSD9",
+    "af_id": "AF-Q9NSD9-F1",
+    "version": 6,
+    "global_plddt": 94.56,
+    "fraction_plddt": {
+      "very_low": 0.0,
+      "low": 0.003,
+      "confident": 0.088,
+      "very_high": 0.908
+    },
+    "seq_len": 589,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NSD9-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NSD9-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NSD9-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NSD9-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "GARS1",
+    "uniprot": "P41250",
+    "af_id": "AF-P41250-F1",
+    "version": 6,
+    "global_plddt": 86.12,
+    "fraction_plddt": {
+      "very_low": 0.084,
+      "low": 0.022,
+      "confident": 0.314,
+      "very_high": 0.581
+    },
+    "seq_len": 739,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P41250-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P41250-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P41250-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P41250-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "HARS1",
+    "uniprot": "P12081",
+    "af_id": "AF-P12081-F1",
+    "version": 6,
+    "global_plddt": 91.81,
+    "fraction_plddt": {
+      "very_low": 0.022,
+      "low": 0.055,
+      "confident": 0.11,
+      "very_high": 0.813
+    },
+    "seq_len": 509,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P12081-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P12081-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P12081-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P12081-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "IARS1",
+    "uniprot": "P41252",
+    "af_id": "AF-P41252-F1",
+    "version": 6,
+    "global_plddt": 88.75,
+    "fraction_plddt": {
+      "very_low": 0.006,
+      "low": 0.048,
+      "confident": 0.38,
+      "very_high": 0.566
+    },
+    "seq_len": 1262,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P41252-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P41252-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P41252-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P41252-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "KARS1",
+    "uniprot": "Q15046",
+    "af_id": "AF-Q15046-F1",
+    "version": 6,
+    "global_plddt": 90.5,
+    "fraction_plddt": {
+      "very_low": 0.08,
+      "low": 0.023,
+      "confident": 0.079,
+      "very_high": 0.817
+    },
+    "seq_len": 597,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q15046-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q15046-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q15046-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q15046-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "LARS1",
+    "uniprot": "Q9P2J5",
+    "af_id": "AF-Q9P2J5-F1",
+    "version": 6,
+    "global_plddt": 90.5,
+    "fraction_plddt": {
+      "very_low": 0.036,
+      "low": 0.014,
+      "confident": 0.217,
+      "very_high": 0.733
+    },
+    "seq_len": 1176,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9P2J5-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9P2J5-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q9P2J5-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q9P2J5-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "MARS1",
+    "uniprot": "P56192",
+    "af_id": "AF-P56192-F1",
+    "version": 6,
+    "global_plddt": 90.31,
+    "fraction_plddt": {
+      "very_low": 0.043,
+      "low": 0.012,
+      "confident": 0.212,
+      "very_high": 0.732
+    },
+    "seq_len": 900,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P56192-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P56192-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P56192-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P56192-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "NARS1",
+    "uniprot": "O43776",
+    "af_id": "AF-O43776-F1",
+    "version": 6,
+    "global_plddt": 93.88,
+    "fraction_plddt": {
+      "very_low": 0.002,
+      "low": 0.004,
+      "confident": 0.186,
+      "very_high": 0.808
+    },
+    "seq_len": 548,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-O43776-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-O43776-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-O43776-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-O43776-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "QARS1",
+    "uniprot": "P47897",
+    "af_id": "AF-P47897-F1",
+    "version": 6,
+    "global_plddt": 89.75,
+    "fraction_plddt": {
+      "very_low": 0.039,
+      "low": 0.032,
+      "confident": 0.152,
+      "very_high": 0.777
+    },
+    "seq_len": 775,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P47897-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P47897-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P47897-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P47897-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "RARS1",
+    "uniprot": "P54136",
+    "af_id": "AF-P54136-F1",
+    "version": 6,
+    "global_plddt": 92.12,
+    "fraction_plddt": {
+      "very_low": 0.006,
+      "low": 0.03,
+      "confident": 0.182,
+      "very_high": 0.782
+    },
+    "seq_len": 660,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P54136-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P54136-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P54136-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P54136-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "SARS1",
+    "uniprot": "P49591",
+    "af_id": "AF-P49591-F1",
+    "version": 6,
+    "global_plddt": 93.38,
+    "fraction_plddt": {
+      "very_low": 0.01,
+      "low": 0.058,
+      "confident": 0.07,
+      "very_high": 0.862
+    },
+    "seq_len": 514,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P49591-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P49591-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P49591-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P49591-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "TARS1",
+    "uniprot": "P26639",
+    "af_id": "AF-P26639-F1",
+    "version": 6,
+    "global_plddt": 90.5,
+    "fraction_plddt": {
+      "very_low": 0.057,
+      "low": 0.001,
+      "confident": 0.112,
+      "very_high": 0.83
+    },
+    "seq_len": 723,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P26639-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P26639-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P26639-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P26639-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "VARS1",
+    "uniprot": "P26640",
+    "af_id": "AF-P26640-F1",
+    "version": 6,
+    "global_plddt": 87.75,
+    "fraction_plddt": {
+      "very_low": 0.039,
+      "low": 0.047,
+      "confident": 0.277,
+      "very_high": 0.637
+    },
+    "seq_len": 1264,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P26640-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P26640-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P26640-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P26640-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "WARS1",
+    "uniprot": "P23381",
+    "af_id": "AF-P23381-F1",
+    "version": 6,
+    "global_plddt": 91.62,
+    "fraction_plddt": {
+      "very_low": 0.042,
+      "low": 0.013,
+      "confident": 0.187,
+      "very_high": 0.758
+    },
+    "seq_len": 471,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P23381-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P23381-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P23381-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P23381-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "YARS1",
+    "uniprot": "P54577",
+    "af_id": "AF-P54577-F1",
+    "version": 6,
+    "global_plddt": 90.81,
+    "fraction_plddt": {
+      "very_low": 0.03,
+      "low": 0.04,
+      "confident": 0.146,
+      "very_high": 0.784
+    },
+    "seq_len": 528,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P54577-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P54577-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P54577-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P54577-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "AARS2",
+    "uniprot": "Q5JTZ9",
+    "af_id": "AF-Q5JTZ9-F1",
+    "version": 6,
+    "global_plddt": 87.88,
+    "fraction_plddt": {
+      "very_low": 0.045,
+      "low": 0.03,
+      "confident": 0.311,
+      "very_high": 0.614
+    },
+    "seq_len": 985,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q5JTZ9-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q5JTZ9-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q5JTZ9-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q5JTZ9-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "CARS2",
+    "uniprot": "Q9HA77",
+    "af_id": "AF-Q9HA77-F1",
+    "version": 6,
+    "global_plddt": 86.06,
+    "fraction_plddt": {
+      "very_low": 0.098,
+      "low": 0.057,
+      "confident": 0.177,
+      "very_high": 0.668
+    },
+    "seq_len": 564,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9HA77-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9HA77-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q9HA77-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q9HA77-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "DARS2",
+    "uniprot": "Q6PI48",
+    "af_id": "AF-Q6PI48-F1",
+    "version": 6,
+    "global_plddt": 89.19,
+    "fraction_plddt": {
+      "very_low": 0.073,
+      "low": 0.023,
+      "confident": 0.126,
+      "very_high": 0.778
+    },
+    "seq_len": 645,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q6PI48-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q6PI48-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q6PI48-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q6PI48-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "EARS2",
+    "uniprot": "Q5JPH6",
+    "af_id": "AF-Q5JPH6-F1",
+    "version": 6,
+    "global_plddt": 89.44,
+    "fraction_plddt": {
+      "very_low": 0.05,
+      "low": 0.04,
+      "confident": 0.134,
+      "very_high": 0.776
+    },
+    "seq_len": 523,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q5JPH6-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q5JPH6-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q5JPH6-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q5JPH6-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "FARS2",
+    "uniprot": "O95363",
+    "af_id": "AF-O95363-F1",
+    "version": 6,
+    "global_plddt": 89.62,
+    "fraction_plddt": {
+      "very_low": 0.1,
+      "low": 0.002,
+      "confident": 0.053,
+      "very_high": 0.845
+    },
+    "seq_len": 451,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-O95363-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-O95363-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-O95363-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-O95363-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "HARS2",
+    "uniprot": "P49590",
+    "af_id": "AF-P49590-F1",
+    "version": 6,
+    "global_plddt": 88.06,
+    "fraction_plddt": {
+      "very_low": 0.057,
+      "low": 0.075,
+      "confident": 0.132,
+      "very_high": 0.735
+    },
+    "seq_len": 506,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P49590-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P49590-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-P49590-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-P49590-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "IARS2",
+    "uniprot": "Q9NSE4",
+    "af_id": "AF-Q9NSE4-F1",
+    "version": 6,
+    "global_plddt": 89.38,
+    "fraction_plddt": {
+      "very_low": 0.055,
+      "low": 0.011,
+      "confident": 0.153,
+      "very_high": 0.781
+    },
+    "seq_len": 1012,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NSE4-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NSE4-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NSE4-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NSE4-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "LARS2",
+    "uniprot": "Q15031",
+    "af_id": "AF-Q15031-F1",
+    "version": 6,
+    "global_plddt": 90.5,
+    "fraction_plddt": {
+      "very_low": 0.042,
+      "low": 0.018,
+      "confident": 0.159,
+      "very_high": 0.781
+    },
+    "seq_len": 903,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q15031-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q15031-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q15031-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q15031-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "MARS2",
+    "uniprot": "Q96GW9",
+    "af_id": "AF-Q96GW9-F1",
+    "version": 6,
+    "global_plddt": 89.31,
+    "fraction_plddt": {
+      "very_low": 0.086,
+      "low": 0.01,
+      "confident": 0.108,
+      "very_high": 0.796
+    },
+    "seq_len": 593,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q96GW9-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q96GW9-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q96GW9-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q96GW9-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "NARS2",
+    "uniprot": "Q96I59",
+    "af_id": "AF-Q96I59-F1",
+    "version": 6,
+    "global_plddt": 91.44,
+    "fraction_plddt": {
+      "very_low": 0.046,
+      "low": 0.029,
+      "confident": 0.115,
+      "very_high": 0.809
+    },
+    "seq_len": 477,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q96I59-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q96I59-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q96I59-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q96I59-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "PARS2",
+    "uniprot": "Q7L3T8",
+    "af_id": "AF-Q7L3T8-F1",
+    "version": 6,
+    "global_plddt": 88.19,
+    "fraction_plddt": {
+      "very_low": 0.099,
+      "low": 0.019,
+      "confident": 0.095,
+      "very_high": 0.787
+    },
+    "seq_len": 475,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q7L3T8-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q7L3T8-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q7L3T8-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q7L3T8-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "RARS2",
+    "uniprot": "Q5T160",
+    "af_id": "AF-Q5T160-F1",
+    "version": 6,
+    "global_plddt": 89.06,
+    "fraction_plddt": {
+      "very_low": 0.002,
+      "low": 0.073,
+      "confident": 0.292,
+      "very_high": 0.633
+    },
+    "seq_len": 578,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q5T160-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q5T160-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q5T160-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q5T160-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "SARS2",
+    "uniprot": "Q9NP81",
+    "af_id": "AF-Q9NP81-F1",
+    "version": 6,
+    "global_plddt": 90.5,
+    "fraction_plddt": {
+      "very_low": 0.075,
+      "low": 0.027,
+      "confident": 0.066,
+      "very_high": 0.832
+    },
+    "seq_len": 518,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NP81-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NP81-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NP81-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q9NP81-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "TARS2",
+    "uniprot": "Q9BW92",
+    "af_id": "AF-Q9BW92-F1",
+    "version": 6,
+    "global_plddt": 91.06,
+    "fraction_plddt": {
+      "very_low": 0.052,
+      "low": 0.017,
+      "confident": 0.103,
+      "very_high": 0.829
+    },
+    "seq_len": 718,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9BW92-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9BW92-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q9BW92-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q9BW92-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "VARS2",
+    "uniprot": "Q5ST30",
+    "af_id": "AF-Q5ST30-F1",
+    "version": 6,
+    "global_plddt": 87.75,
+    "fraction_plddt": {
+      "very_low": 0.066,
+      "low": 0.036,
+      "confident": 0.213,
+      "very_high": 0.686
+    },
+    "seq_len": 1063,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q5ST30-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q5ST30-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q5ST30-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q5ST30-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "WARS2",
+    "uniprot": "Q9UGM6",
+    "af_id": "AF-Q9UGM6-F1",
+    "version": 6,
+    "global_plddt": 89.75,
+    "fraction_plddt": {
+      "very_low": 0.072,
+      "low": 0.044,
+      "confident": 0.086,
+      "very_high": 0.797
+    },
+    "seq_len": 360,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9UGM6-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9UGM6-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q9UGM6-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q9UGM6-F1-predicted_aligned_error_v6.json"
+  },
+  {
+    "symbol": "YARS2",
+    "uniprot": "Q9Y2Z4",
+    "af_id": "AF-Q9Y2Z4-F1",
+    "version": 6,
+    "global_plddt": 87.19,
+    "fraction_plddt": {
+      "very_low": 0.073,
+      "low": 0.027,
+      "confident": 0.193,
+      "very_high": 0.706
+    },
+    "seq_len": 477,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9Y2Z4-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9Y2Z4-F1-model_v6.pdb",
+    "plddt_url": "https://alphafold.ebi.ac.uk/files/AF-Q9Y2Z4-F1-confidence_v6.json",
+    "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q9Y2Z4-F1-predicted_aligned_error_v6.json"
+  }
+]

@@ -1,0 +1,8 @@
+# Large derived data subsets (regenerable from DepMap 24Q4 + roster; see depmap_inputs/README.md)
+depmap_inputs/aars_expression.csv
+depmap_inputs/aars_geneeffect_24q4.csv
+depmap_inputs/sanger_scaledBF_aars.csv
+# transient
+__pycache__/
+*.pyc
+handoff/

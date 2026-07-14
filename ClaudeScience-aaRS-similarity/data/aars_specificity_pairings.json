@@ -1,0 +1,204 @@
+{
+  "pairs": [
+    {
+      "amino_acid": "Ala",
+      "cyto": "AARS1",
+      "cyto_uniprot": "P49588",
+      "mito": "AARS2",
+      "mito_uniprot": "Q5JTZ9",
+      "class": "II",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Cys",
+      "cyto": "CARS1",
+      "cyto_uniprot": "P49589",
+      "mito": "CARS2",
+      "mito_uniprot": "Q9HA77",
+      "class": "I",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Asp",
+      "cyto": "DARS1",
+      "cyto_uniprot": "P14868",
+      "mito": "DARS2",
+      "mito_uniprot": "Q6PI48",
+      "class": "II",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "His",
+      "cyto": "HARS1",
+      "cyto_uniprot": "P12081",
+      "mito": "HARS2",
+      "mito_uniprot": "P49590",
+      "class": "II",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Ile",
+      "cyto": "IARS1",
+      "cyto_uniprot": "P41252",
+      "mito": "IARS2",
+      "mito_uniprot": "Q9NSE4",
+      "class": "I",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Leu",
+      "cyto": "LARS1",
+      "cyto_uniprot": "Q9P2J5",
+      "mito": "LARS2",
+      "mito_uniprot": "Q15031",
+      "class": "I",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Met",
+      "cyto": "MARS1",
+      "cyto_uniprot": "P56192",
+      "mito": "MARS2",
+      "mito_uniprot": "Q96GW9",
+      "class": "I",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Asn",
+      "cyto": "NARS1",
+      "cyto_uniprot": "O43776",
+      "mito": "NARS2",
+      "mito_uniprot": "Q96I59",
+      "class": "II",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Arg",
+      "cyto": "RARS1",
+      "cyto_uniprot": "P54136",
+      "mito": "RARS2",
+      "mito_uniprot": "Q5T160",
+      "class": "I",
+      "is_primary": true,
+      "note": ""
+    },
+    {
+      "amino_acid": "Ser",
+      "cyto": "SARS1",
+      "cyto_uniprot": "P49591",
+      "mito": "SARS2",
+      "mito_uniprot": "Q9NP81",
+      "class": "II",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Thr",
+      "cyto": "TARS1",
+      "cyto_uniprot": "P26639",
+      "mito": "TARS2",
+      "mito_uniprot": "Q9BW92",
+      "class": "II",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Val",
+      "cyto": "VARS1",
+      "cyto_uniprot": "P26640",
+      "mito": "VARS2",
+      "mito_uniprot": "Q5ST30",
+      "class": "I",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Trp",
+      "cyto": "WARS1",
+      "cyto_uniprot": "P23381",
+      "mito": "WARS2",
+      "mito_uniprot": "Q9UGM6",
+      "class": "I",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Tyr",
+      "cyto": "YARS1",
+      "cyto_uniprot": "P54577",
+      "mito": "YARS2",
+      "mito_uniprot": "Q9Y2Z4",
+      "class": "I",
+      "is_primary": false,
+      "note": ""
+    },
+    {
+      "amino_acid": "Phe",
+      "cyto": "FARSA",
+      "cyto_uniprot": "Q9Y285",
+      "mito": "FARS2",
+      "mito_uniprot": "O95363",
+      "class": "II",
+      "is_primary": false,
+      "note": "FARSA=catalytic alpha; FARSB has no mt counterpart"
+    },
+    {
+      "amino_acid": "Glu",
+      "cyto": "EPRS1",
+      "cyto_uniprot": "P07814",
+      "mito": "EARS2",
+      "mito_uniprot": "Q5JPH6",
+      "class": "I",
+      "is_primary": false,
+      "note": "EPRS1 Glu unit"
+    },
+    {
+      "amino_acid": "Pro",
+      "cyto": "EPRS1",
+      "cyto_uniprot": "P07814",
+      "mito": "PARS2",
+      "mito_uniprot": "Q7L3T8",
+      "class": "II",
+      "is_primary": false,
+      "note": "EPRS1 Pro unit"
+    }
+  ],
+  "exceptions": [
+    {
+      "kind": "single_dual_localized",
+      "symbol": "GARS1",
+      "amino_acid": "Gly",
+      "class": "II",
+      "reason": "Single gene dual-localized to cytosol and mitochondria; no separate mt gene."
+    },
+    {
+      "kind": "single_dual_localized",
+      "symbol": "KARS1",
+      "amino_acid": "Lys",
+      "class": "II",
+      "reason": "Single gene dual-localized to cytosol and mitochondria; no separate mt gene."
+    },
+    {
+      "kind": "no_mito_partner",
+      "symbol": "QARS1",
+      "amino_acid": "Gln",
+      "class": "I",
+      "reason": "No mitochondrial GlnRS in human; mt Gln-tRNA charged via GatCAB transamidation of Glu-tRNA(Gln)."
+    },
+    {
+      "kind": "cyto_beta_subunit_no_mt_counterpart",
+      "symbol": "FARSB",
+      "amino_acid": "Phe",
+      "class": "II",
+      "reason": "Beta subunit of cytosolic (alpha2beta2) PheRS; structural/anticodon-binding. Mt PheRS (FARS2) is monomeric with no beta-subunit counterpart."
+    }
+  ]
+}

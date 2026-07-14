@@ -1,0 +1,5071 @@
+{
+  "P49588": {
+    "symbol": "AARS1",
+    "length": 968,
+    "entries": [
+      {
+        "accession": "IPR002318",
+        "name": "Alanine-tRNA ligase, class IIc",
+        "type": "family",
+        "frags": [
+          [
+            4,
+            960
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.989
+      },
+      {
+        "accession": "IPR023033",
+        "name": "Alanine-tRNA ligase, eukaryota/bacteria",
+        "type": "family",
+        "frags": [
+          [
+            1,
+            963
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.995
+      },
+      {
+        "accession": "IPR003156",
+        "name": "DHHA1 domain",
+        "type": "domain",
+        "frags": [
+          [
+            855,
+            959
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.108
+      },
+      {
+        "accession": "IPR012947",
+        "name": "Threonyl/alanyl tRNA synthetase, SAD",
+        "type": "domain",
+        "frags": [
+          [
+            694,
+            753
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.062
+      },
+      {
+        "accession": "IPR018164",
+        "name": "Alanyl-tRNA synthetase, class IIc, N-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            9,
+            596
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.607
+      },
+      {
+        "accession": "IPR018165",
+        "name": "Alanyl-tRNA synthetase, class IIc, core domain",
+        "type": "domain",
+        "frags": [
+          [
+            5,
+            766
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.787
+      },
+      {
+        "accession": "IPR009000",
+        "name": "Translation protein, beta-barrel domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            515,
+            593
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.082
+      },
+      {
+        "accession": "IPR018162",
+        "name": "Alanine-tRNA ligase, class IIc, anti-codon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            259,
+            458
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.207
+      },
+      {
+        "accession": "IPR018163",
+        "name": "Threonyl/alanyl tRNA synthetase, class II-like, putative editing domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            597,
+            760
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.169
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            4,
+            258
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.263
+      }
+    ],
+    "catalytic_span": [
+      4,
+      766
+    ],
+    "catalytic_entries_used": [
+      "IPR018165",
+      "IPR045864"
+    ]
+  },
+  "P49589": {
+    "symbol": "CARS1",
+    "length": 748,
+    "entries": [
+      {
+        "accession": "IPR015803",
+        "name": "Cysteine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            29,
+            640
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.818
+      },
+      {
+        "accession": "IPR024909",
+        "name": "Cysteinyl-tRNA synthetase/mycothiol ligase",
+        "type": "family",
+        "frags": [
+          [
+            15,
+            651
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.852
+      },
+      {
+        "accession": "IPR032678",
+        "name": "tRNA synthetases class I, catalytic domain",
+        "type": "domain",
+        "frags": [
+          [
+            30,
+            452
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.566
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            487,
+            634
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.198
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            14,
+            445
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.578
+      }
+    ],
+    "catalytic_span": [
+      14,
+      452
+    ],
+    "catalytic_entries_used": [
+      "IPR032678",
+      "IPR014729"
+    ]
+  },
+  "P14868": {
+    "symbol": "DARS1",
+    "length": 501,
+    "entries": [
+      {
+        "accession": "IPR002312",
+        "name": "Aspartyl/Asparaginyl-tRNA synthetase, class IIb",
+        "type": "family",
+        "frags": [
+          [
+            246,
+            258
+          ],
+          [
+            263,
+            276
+          ],
+          [
+            416,
+            432
+          ],
+          [
+            456,
+            470
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.118
+      },
+      {
+        "accession": "IPR004523",
+        "name": "Aspartate-tRNA synthetase, type 2",
+        "type": "family",
+        "frags": [
+          [
+            6,
+            501
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.99
+      },
+      {
+        "accession": "IPR004364",
+        "name": "Aminoacyl-tRNA synthetase, class II (D/K/N)",
+        "type": "domain",
+        "frags": [
+          [
+            175,
+            495
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.641
+      },
+      {
+        "accession": "IPR004365",
+        "name": "OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",
+        "type": "domain",
+        "frags": [
+          [
+            60,
+            145
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.172
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            196,
+            501
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.611
+      },
+      {
+        "accession": "IPR012340",
+        "name": "Nucleic acid-binding, OB-fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            21,
+            152
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.263
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            153,
+            501
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.697
+      }
+    ],
+    "catalytic_span": [
+      153,
+      501
+    ],
+    "catalytic_entries_used": [
+      "IPR004364",
+      "IPR006195",
+      "IPR045864"
+    ]
+  },
+  "P07814": {
+    "symbol": "EPRS1",
+    "length": 1512,
+    "entries": [
+      {
+        "accession": "IPR000924",
+        "name": "Glutamyl/glutaminyl-tRNA synthetase",
+        "type": "family",
+        "frags": [
+          [
+            201,
+            213
+          ],
+          [
+            215,
+            226
+          ],
+          [
+            230,
+            243
+          ],
+          [
+            375,
+            385
+          ],
+          [
+            391,
+            399
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.039
+      },
+      {
+        "accession": "IPR004499",
+        "name": "Proline-tRNA ligase, class IIa, archaeal-type",
+        "type": "family",
+        "frags": [
+          [
+            585,
+            1512
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.614
+      },
+      {
+        "accession": "IPR004526",
+        "name": "Glutamyl-tRNA synthetase, archaeal/eukaryotic cytosolic",
+        "type": "family",
+        "frags": [
+          [
+            77,
+            691
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.407
+      },
+      {
+        "accession": "IPR000738",
+        "name": "WHEP-TRS domain",
+        "type": "domain",
+        "frags": [
+          [
+            749,
+            810
+          ],
+          [
+            822,
+            888
+          ],
+          [
+            900,
+            966
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.13
+      },
+      {
+        "accession": "IPR002314",
+        "name": "Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",
+        "type": "domain",
+        "frags": [
+          [
+            1113,
+            1284
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.114
+      },
+      {
+        "accession": "IPR004154",
+        "name": "Anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            1303,
+            1403
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.067
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            1056,
+            1296
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.159
+      },
+      {
+        "accession": "IPR016061",
+        "name": "Proline-tRNA ligase, class II, C-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            1430,
+            1512
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.055
+      },
+      {
+        "accession": "IPR020058",
+        "name": "Glutamyl/glutaminyl-tRNA synthetase, class Ib, catalytic domain",
+        "type": "domain",
+        "frags": [
+          [
+            197,
+            501
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.202
+      },
+      {
+        "accession": "IPR020059",
+        "name": "Glutamyl/glutaminyl-tRNA synthetase, class Ib, anti-codon binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            504,
+            594
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.06
+      },
+      {
+        "accession": "IPR033721",
+        "name": "Prolyl-tRNA synthetase, catalytic domain",
+        "type": "domain",
+        "frags": [
+          [
+            1023,
+            1286
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.175
+      },
+      {
+        "accession": "IPR049437",
+        "name": "tRNA synthetases class I (E and Q), anti-codon binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            606,
+            681
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.05
+      },
+      {
+        "accession": "IPR053836",
+        "name": "Nuclear-export cofactor Arc1-like, N-terminal domain",
+        "type": "domain",
+        "frags": [
+          [
+            92,
+            155
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.042
+      },
+      {
+        "accession": "IPR009068",
+        "name": "uS15/NS1, RNA-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            752,
+            805
+          ],
+          [
+            824,
+            878
+          ],
+          [
+            904,
+            955
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.106
+      },
+      {
+        "accession": "IPR011035",
+        "name": "Large ribosomal subunit protein bL25/Gln-tRNA synthetase, anti-codon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            504,
+            707
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.135
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            172,
+            507
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.222
+      },
+      {
+        "accession": "IPR017449",
+        "name": "Prolyl-tRNA synthetase, class II",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            1424,
+            1512
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.059
+      },
+      {
+        "accession": "IPR020056",
+        "name": "Large ribosomal subunit protein bL25/Gln-tRNA synthetase, N-terminal",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            513,
+            614
+          ],
+          [
+            615,
+            690
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.118
+      },
+      {
+        "accession": "IPR036282",
+        "name": "Glutathione S-transferase, C-terminal domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            51,
+            162
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.074
+      },
+      {
+        "accession": "IPR036621",
+        "name": "Anticodon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            1297,
+            1421
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.083
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            1016,
+            1296
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.186
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            204,
+            215
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.008
+      }
+    ],
+    "catalytic_span": [
+      172,
+      1512
+    ],
+    "catalytic_entries_used": [
+      "IPR002314",
+      "IPR006195",
+      "IPR020058",
+      "IPR033721",
+      "IPR014729",
+      "IPR017449",
+      "IPR045864"
+    ]
+  },
+  "Q9Y285": {
+    "symbol": "FARSA",
+    "length": 508,
+    "entries": [
+      {
+        "accession": "IPR004529",
+        "name": "Phenylalanyl-tRNA synthetase, class IIc, alpha subunit",
+        "type": "family",
+        "frags": [
+          [
+            164,
+            483
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.63
+      },
+      {
+        "accession": "IPR002319",
+        "name": "Phenylalanyl-tRNA synthetase",
+        "type": "domain",
+        "frags": [
+          [
+            210,
+            483
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.539
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            229,
+            502
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.539
+      },
+      {
+        "accession": "IPR040586",
+        "name": "PheRS DNA binding domain 2",
+        "type": "domain",
+        "frags": [
+          [
+            134,
+            165
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.063
+      },
+      {
+        "accession": "IPR040724",
+        "name": "PheRS, DNA binding domain 1",
+        "type": "domain",
+        "frags": [
+          [
+            3,
+            61
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.116
+      },
+      {
+        "accession": "IPR040725",
+        "name": "PheRS, DNA binding domain 3",
+        "type": "domain",
+        "frags": [
+          [
+            75,
+            131
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.112
+      },
+      {
+        "accession": "IPR036390",
+        "name": "Winged helix DNA-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            9,
+            88
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.157
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            176,
+            508
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.656
+      }
+    ],
+    "catalytic_span": [
+      176,
+      508
+    ],
+    "catalytic_entries_used": [
+      "IPR006195",
+      "IPR045864"
+    ]
+  },
+  "Q9NSD9": {
+    "symbol": "FARSB",
+    "length": 589,
+    "entries": [
+      {
+        "accession": "IPR004531",
+        "name": "Phenylalanyl-tRNA synthetase, class IIc, beta subunit, archaeal/eukaryotic type",
+        "type": "family",
+        "frags": [
+          [
+            1,
+            588
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.998
+      },
+      {
+        "accession": "IPR045060",
+        "name": "Phenylalanine-tRNA ligase, class IIc, beta subunit",
+        "type": "family",
+        "frags": [
+          [
+            1,
+            589
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 1.0
+      },
+      {
+        "accession": "IPR005146",
+        "name": "B3/B4 tRNA-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            117,
+            279
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.277
+      },
+      {
+        "accession": "IPR005147",
+        "name": "tRNA synthetase, B5-domain",
+        "type": "domain",
+        "frags": [
+          [
+            302,
+            379
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.132
+      },
+      {
+        "accession": "IPR040659",
+        "name": "Phenylalanine--tRNA ligase beta subunit, B1 domain",
+        "type": "domain",
+        "frags": [
+          [
+            1,
+            90
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.153
+      },
+      {
+        "accession": "IPR041616",
+        "name": "Phenylalanyl tRNA synthetase beta chain, core domain",
+        "type": "domain",
+        "frags": [
+          [
+            377,
+            588
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.36
+      },
+      {
+        "accession": "IPR009061",
+        "name": "Putative DNA-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            5,
+            85
+          ],
+          [
+            305,
+            378
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.263
+      },
+      {
+        "accession": "IPR020825",
+        "name": "Phenylalanyl-tRNA synthetase-like, B3/B4",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            97,
+            303
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.351
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            371,
+            589
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.372
+      }
+    ],
+    "catalytic_span": [
+      371,
+      589
+    ],
+    "catalytic_entries_used": [
+      "IPR045864"
+    ]
+  },
+  "P41250": {
+    "symbol": "GARS1",
+    "length": 739,
+    "entries": [
+      {
+        "accession": "IPR002315",
+        "name": "Glycyl-tRNA synthetase",
+        "type": "family",
+        "frags": [
+          [
+            121,
+            708
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.796
+      },
+      {
+        "accession": "IPR027031",
+        "name": "Glycyl-tRNA synthetase/DNA polymerase subunit gamma-2",
+        "type": "family",
+        "frags": [
+          [
+            65,
+            730
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.901
+      },
+      {
+        "accession": "IPR000738",
+        "name": "WHEP-TRS domain",
+        "type": "domain",
+        "frags": [
+          [
+            63,
+            122
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.081
+      },
+      {
+        "accession": "IPR002314",
+        "name": "Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",
+        "type": "domain",
+        "frags": [
+          [
+            295,
+            369
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.101
+      },
+      {
+        "accession": "IPR004154",
+        "name": "Anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            615,
+            708
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.127
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            262,
+            608
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.47
+      },
+      {
+        "accession": "IPR033731",
+        "name": "Glycyl-tRNA synthetase-like core domain",
+        "type": "domain",
+        "frags": [
+          [
+            124,
+            470
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.47
+      },
+      {
+        "accession": "IPR009068",
+        "name": "uS15/NS1, RNA-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            70,
+            105
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.049
+      },
+      {
+        "accession": "IPR036621",
+        "name": "Anticodon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            613,
+            730
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.16
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            121,
+            618
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.674
+      }
+    ],
+    "catalytic_span": [
+      121,
+      618
+    ],
+    "catalytic_entries_used": [
+      "IPR002314",
+      "IPR006195",
+      "IPR045864"
+    ]
+  },
+  "P12081": {
+    "symbol": "HARS1",
+    "length": 509,
+    "entries": [
+      {
+        "accession": "IPR004516",
+        "name": "Histidine-tRNA ligase/ATP phosphoribosyltransferase regulatory subunit",
+        "type": "family",
+        "frags": [
+          [
+            55,
+            500
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.876
+      },
+      {
+        "accession": "IPR015807",
+        "name": "Histidine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            54,
+            500
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.878
+      },
+      {
+        "accession": "IPR000738",
+        "name": "WHEP-TRS domain",
+        "type": "domain",
+        "frags": [
+          [
+            3,
+            60
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.114
+      },
+      {
+        "accession": "IPR004154",
+        "name": "Anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            410,
+            500
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.179
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            37,
+            393
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.701
+      },
+      {
+        "accession": "IPR033656",
+        "name": "Histidyl-anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            408,
+            499
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.181
+      },
+      {
+        "accession": "IPR041715",
+        "name": "Class II Histidinyl-tRNA synthetase (HisRS)-like catalytic core domain",
+        "type": "domain",
+        "frags": [
+          [
+            61,
+            394
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.656
+      },
+      {
+        "accession": "IPR009068",
+        "name": "uS15/NS1, RNA-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            5,
+            57
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.104
+      },
+      {
+        "accession": "IPR036621",
+        "name": "Anticodon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            405,
+            506
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.2
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            48,
+            404
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.701
+      }
+    ],
+    "catalytic_span": [
+      37,
+      404
+    ],
+    "catalytic_entries_used": [
+      "IPR006195",
+      "IPR041715",
+      "IPR045864"
+    ]
+  },
+  "P41252": {
+    "symbol": "IARS1",
+    "length": 1262,
+    "entries": [
+      {
+        "accession": "IPR002301",
+        "name": "Isoleucine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            5,
+            862
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.68
+      },
+      {
+        "accession": "IPR023586",
+        "name": "Isoleucine-tRNA ligase, type 2",
+        "type": "family",
+        "frags": [
+          [
+            2,
+            1070
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.847
+      },
+      {
+        "accession": "IPR002300",
+        "name": "Aminoacyl-tRNA synthetase, class Ia",
+        "type": "domain",
+        "frags": [
+          [
+            17,
+            638
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.493
+      },
+      {
+        "accession": "IPR013155",
+        "name": "Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            693,
+            849
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.124
+      },
+      {
+        "accession": "IPR033709",
+        "name": "Isoleucyl tRNA synthetase type 2, anticodon-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            640,
+            833
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.154
+      },
+      {
+        "accession": "IPR057033",
+        "name": "Isoleucine--tRNA ligase, cytoplasmic, ubiquitin-like domain",
+        "type": "domain",
+        "frags": [
+          [
+            1077,
+            1160
+          ],
+          [
+            1169,
+            1259
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.139
+      },
+      {
+        "accession": "IPR009008",
+        "name": "Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            199,
+            397
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.158
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            655,
+            910
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.203
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            2,
+            212
+          ],
+          [
+            360,
+            639
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.389
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            48,
+            59
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.01
+      }
+    ],
+    "catalytic_span": [
+      2,
+      639
+    ],
+    "catalytic_entries_used": [
+      "IPR002300",
+      "IPR014729"
+    ]
+  },
+  "Q15046": {
+    "symbol": "KARS1",
+    "length": 597,
+    "entries": [
+      {
+        "accession": "IPR002313",
+        "name": "Lysine-tRNA ligase, class II",
+        "type": "family",
+        "frags": [
+          [
+            73,
+            576
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.844
+      },
+      {
+        "accession": "IPR034762",
+        "name": "Bacterial/eukaryotic lysine-tRNA ligase, class II",
+        "type": "family",
+        "frags": [
+          [
+            24,
+            585
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.941
+      },
+      {
+        "accession": "IPR004364",
+        "name": "Aminoacyl-tRNA synthetase, class II (D/K/N)",
+        "type": "domain",
+        "frags": [
+          [
+            222,
+            573
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.59
+      },
+      {
+        "accession": "IPR004365",
+        "name": "OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",
+        "type": "domain",
+        "frags": [
+          [
+            127,
+            206
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.134
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            244,
+            575
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.556
+      },
+      {
+        "accession": "IPR018149",
+        "name": "Lysyl-tRNA synthetase, class II, C-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            237,
+            575
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.568
+      },
+      {
+        "accession": "IPR044136",
+        "name": "Lysine-tRNA ligase, class II, N-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            125,
+            234
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.184
+      },
+      {
+        "accession": "IPR012340",
+        "name": "Nucleic acid-binding, OB-fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            71,
+            215
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.243
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            218,
+            595
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.633
+      }
+    ],
+    "catalytic_span": [
+      218,
+      595
+    ],
+    "catalytic_entries_used": [
+      "IPR004364",
+      "IPR006195",
+      "IPR045864"
+    ]
+  },
+  "Q9P2J5": {
+    "symbol": "LARS1",
+    "length": 1176,
+    "entries": [
+      {
+        "accession": "IPR004493",
+        "name": "Leucyl-tRNA synthetase, class Ia, archaeal/eukaryotic cytosolic",
+        "type": "family",
+        "frags": [
+          [
+            1,
+            1062
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.903
+      },
+      {
+        "accession": "IPR002300",
+        "name": "Aminoacyl-tRNA synthetase, class Ia",
+        "type": "domain",
+        "frags": [
+          [
+            20,
+            103
+          ],
+          [
+            188,
+            755
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.554
+      },
+      {
+        "accession": "IPR013155",
+        "name": "Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            794,
+            907
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.097
+      },
+      {
+        "accession": "IPR054509",
+        "name": "Leucine--tRNA ligase, ubiquitin-like domain",
+        "type": "domain",
+        "frags": [
+          [
+            1064,
+            1175
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.095
+      },
+      {
+        "accession": "IPR055416",
+        "name": "Leucine--tRNA ligase, RagD-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            940,
+            1013
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.063
+      },
+      {
+        "accession": "IPR009008",
+        "name": "Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            260,
+            517
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.219
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            765,
+            989
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.191
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            16,
+            752
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.627
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            53,
+            64
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.01
+      }
+    ],
+    "catalytic_span": [
+      16,
+      755
+    ],
+    "catalytic_entries_used": [
+      "IPR002300",
+      "IPR014729"
+    ]
+  },
+  "P56192": {
+    "symbol": "MARS1",
+    "length": 900,
+    "entries": [
+      {
+        "accession": "IPR014758",
+        "name": "Methionyl-tRNA synthetase",
+        "type": "family",
+        "frags": [
+          [
+            267,
+            806
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.6
+      },
+      {
+        "accession": "IPR023458",
+        "name": "Methionine-tRNA ligase, type 1",
+        "type": "family",
+        "frags": [
+          [
+            27,
+            895
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.966
+      },
+      {
+        "accession": "IPR000738",
+        "name": "WHEP-TRS domain",
+        "type": "domain",
+        "frags": [
+          [
+            841,
+            900
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.067
+      },
+      {
+        "accession": "IPR004046",
+        "name": "Glutathione S-transferase, C-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            111,
+            180
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.078
+      },
+      {
+        "accession": "IPR010987",
+        "name": "Glutathione S-transferase, C-terminal-like",
+        "type": "domain",
+        "frags": [
+          [
+            74,
+            198
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.139
+      },
+      {
+        "accession": "IPR015413",
+        "name": "Methionyl/Leucyl tRNA synthetase",
+        "type": "domain",
+        "frags": [
+          [
+            266,
+            657
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.436
+      },
+      {
+        "accession": "IPR033911",
+        "name": "Methioninyl-tRNA synthetase core domain",
+        "type": "domain",
+        "frags": [
+          [
+            265,
+            633
+          ],
+          [
+            645,
+            656
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.423
+      },
+      {
+        "accession": "IPR041598",
+        "name": "Methionine--tRNA ligase, N-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            1,
+            74
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.082
+      },
+      {
+        "accession": "IPR041872",
+        "name": "Methionyl-tRNA synthetase, anticodon-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            642,
+            821
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.2
+      },
+      {
+        "accession": "IPR009068",
+        "name": "uS15/NS1, RNA-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            842,
+            894
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.059
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            650,
+            818
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.188
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            265,
+            646
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.424
+      },
+      {
+        "accession": "IPR029038",
+        "name": "Methionyl-tRNA synthetase, Zn-domain",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            401,
+            435
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.039
+      },
+      {
+        "accession": "IPR036249",
+        "name": "Thioredoxin-like superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            1,
+            203
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.226
+      },
+      {
+        "accession": "IPR036282",
+        "name": "Glutathione S-transferase, C-terminal domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            80,
+            188
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.121
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            273,
+            284
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.013
+      }
+    ],
+    "catalytic_span": [
+      265,
+      646
+    ],
+    "catalytic_entries_used": [
+      "IPR014729"
+    ]
+  },
+  "O43776": {
+    "symbol": "NARS1",
+    "length": 548,
+    "entries": [
+      {
+        "accession": "IPR002312",
+        "name": "Aspartyl/Asparaginyl-tRNA synthetase, class IIb",
+        "type": "family",
+        "frags": [
+          [
+            296,
+            308
+          ],
+          [
+            312,
+            325
+          ],
+          [
+            463,
+            479
+          ],
+          [
+            503,
+            517
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.108
+      },
+      {
+        "accession": "IPR004522",
+        "name": "Asparagine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            124,
+            547
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.774
+      },
+      {
+        "accession": "IPR004364",
+        "name": "Aminoacyl-tRNA synthetase, class II (D/K/N)",
+        "type": "domain",
+        "frags": [
+          [
+            226,
+            541
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.577
+      },
+      {
+        "accession": "IPR004365",
+        "name": "OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",
+        "type": "domain",
+        "frags": [
+          [
+            128,
+            207
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.146
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            249,
+            540
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.533
+      },
+      {
+        "accession": "IPR048952",
+        "name": "Asparagine--tRNA ligase, N-terminal domain",
+        "type": "domain",
+        "frags": [
+          [
+            21,
+            110
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.164
+      },
+      {
+        "accession": "IPR012340",
+        "name": "Nucleic acid-binding, OB-fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            93,
+            214
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.223
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            219,
+            548
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.602
+      }
+    ],
+    "catalytic_span": [
+      219,
+      548
+    ],
+    "catalytic_entries_used": [
+      "IPR004364",
+      "IPR006195",
+      "IPR045864"
+    ]
+  },
+  "P47897": {
+    "symbol": "QARS1",
+    "length": 775,
+    "entries": [
+      {
+        "accession": "IPR000924",
+        "name": "Glutamyl/glutaminyl-tRNA synthetase",
+        "type": "family",
+        "frags": [
+          [
+            267,
+            279
+          ],
+          [
+            281,
+            292
+          ],
+          [
+            296,
+            309
+          ],
+          [
+            436,
+            446
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.065
+      },
+      {
+        "accession": "IPR004514",
+        "name": "Glutamine-tRNA synthetase",
+        "type": "family",
+        "frags": [
+          [
+            264,
+            771
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.655
+      },
+      {
+        "accession": "IPR050132",
+        "name": "Glutamine/Glutamate--tRNA Ligase",
+        "type": "family",
+        "frags": [
+          [
+            12,
+            771
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.981
+      },
+      {
+        "accession": "IPR007638",
+        "name": "Glutaminyl-tRNA synthetase, class Ib, non-specific RNA-binding domain 2",
+        "type": "domain",
+        "frags": [
+          [
+            165,
+            254
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.116
+      },
+      {
+        "accession": "IPR007639",
+        "name": "Glutaminyl-tRNA synthetase, class Ib, non-specific RNA-binding domain, N-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            7,
+            162
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.201
+      },
+      {
+        "accession": "IPR020058",
+        "name": "Glutamyl/glutaminyl-tRNA synthetase, class Ib, catalytic domain",
+        "type": "domain",
+        "frags": [
+          [
+            263,
+            562
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.387
+      },
+      {
+        "accession": "IPR020059",
+        "name": "Glutamyl/glutaminyl-tRNA synthetase, class Ib, anti-codon binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            565,
+            665
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.13
+      },
+      {
+        "accession": "IPR049437",
+        "name": "tRNA synthetases class I (E and Q), anti-codon binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            677,
+            752
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.098
+      },
+      {
+        "accession": "IPR011035",
+        "name": "Large ribosomal subunit protein bL25/Gln-tRNA synthetase, anti-codon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            565,
+            771
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.267
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            222,
+            568
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.448
+      },
+      {
+        "accession": "IPR020056",
+        "name": "Large ribosomal subunit protein bL25/Gln-tRNA synthetase, N-terminal",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            569,
+            682
+          ],
+          [
+            683,
+            770
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.261
+      },
+      {
+        "accession": "IPR042558",
+        "name": "Glutaminyl-tRNA synthetase, class Ib, non-specific RNA-binding domain, N-terminal, subdomain 1",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            4,
+            115
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.145
+      },
+      {
+        "accession": "IPR042559",
+        "name": "Glutaminyl-tRNA synthetase, class Ib, non-specific RNA-binding domain, N-terminal, subdomain 2",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            117,
+            185
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.089
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            270,
+            281
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.015
+      }
+    ],
+    "catalytic_span": [
+      165,
+      568
+    ],
+    "catalytic_entries_used": [
+      "IPR007638",
+      "IPR020058",
+      "IPR014729"
+    ]
+  },
+  "P54136": {
+    "symbol": "RARS1",
+    "length": 660,
+    "entries": [
+      {
+        "accession": "IPR001278",
+        "name": "Arginine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            74,
+            660
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.889
+      },
+      {
+        "accession": "IPR005148",
+        "name": "Arginyl tRNA synthetase N-terminal domain",
+        "type": "domain",
+        "frags": [
+          [
+            78,
+            166
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.135
+      },
+      {
+        "accession": "IPR008909",
+        "name": "DALR anticodon binding",
+        "type": "domain",
+        "frags": [
+          [
+            534,
+            660
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.192
+      },
+      {
+        "accession": "IPR035684",
+        "name": "Arginyl-tRNA synthetase, catalytic core domain",
+        "type": "domain",
+        "frags": [
+          [
+            174,
+            520
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.526
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            528,
+            660
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.202
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            186,
+            526
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.517
+      },
+      {
+        "accession": "IPR036695",
+        "name": "Arginyl tRNA synthetase N-terminal domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            51,
+            182
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.2
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            201,
+            212
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.018
+      }
+    ],
+    "catalytic_span": [
+      174,
+      526
+    ],
+    "catalytic_entries_used": [
+      "IPR035684",
+      "IPR014729"
+    ]
+  },
+  "P49591": {
+    "symbol": "SARS1",
+    "length": 514,
+    "entries": [
+      {
+        "accession": "IPR002317",
+        "name": "Serine-tRNA ligase, type1",
+        "type": "family",
+        "frags": [
+          [
+            3,
+            475
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.92
+      },
+      {
+        "accession": "IPR002314",
+        "name": "Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",
+        "type": "domain",
+        "frags": [
+          [
+            259,
+            444
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.362
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            203,
+            453
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.488
+      },
+      {
+        "accession": "IPR015866",
+        "name": "Serine-tRNA synthetase, type1, N-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            2,
+            76
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.146
+      },
+      {
+        "accession": "IPR033729",
+        "name": "Serine-tRNA ligase catalytic core domain",
+        "type": "domain",
+        "frags": [
+          [
+            152,
+            460
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.601
+      },
+      {
+        "accession": "IPR010978",
+        "name": "Class I and II aminoacyl-tRNA synthetase, tRNA-binding arm",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            3,
+            144
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.276
+      },
+      {
+        "accession": "IPR042103",
+        "name": "Serine-tRNA synthetase, type1, N-terminal domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            1,
+            136
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.265
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            137,
+            476
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.661
+      }
+    ],
+    "catalytic_span": [
+      137,
+      476
+    ],
+    "catalytic_entries_used": [
+      "IPR002314",
+      "IPR006195",
+      "IPR033729",
+      "IPR045864"
+    ]
+  },
+  "P26639": {
+    "symbol": "TARS1",
+    "length": 723,
+    "entries": [
+      {
+        "accession": "IPR002320",
+        "name": "Threonine-tRNA ligase, class IIa",
+        "type": "family",
+        "frags": [
+          [
+            148,
+            710
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.779
+      },
+      {
+        "accession": "IPR002314",
+        "name": "Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",
+        "type": "domain",
+        "frags": [
+          [
+            399,
+            608
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.29
+      },
+      {
+        "accession": "IPR004095",
+        "name": "TGS",
+        "type": "domain",
+        "frags": [
+          [
+            79,
+            143
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.09
+      },
+      {
+        "accession": "IPR004154",
+        "name": "Anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            620,
+            710
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.126
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            347,
+            613
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.369
+      },
+      {
+        "accession": "IPR012947",
+        "name": "Threonyl/alanyl tRNA synthetase, SAD",
+        "type": "domain",
+        "frags": [
+          [
+            249,
+            298
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.069
+      },
+      {
+        "accession": "IPR033728",
+        "name": "Threonine-tRNA ligase catalytic core domain",
+        "type": "domain",
+        "frags": [
+          [
+            321,
+            618
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.412
+      },
+      {
+        "accession": "IPR047246",
+        "name": "Threonine-tRNA ligase, class IIa, anticodon-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            618,
+            709
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.127
+      },
+      {
+        "accession": "IPR012675",
+        "name": "Beta-grasp domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            81,
+            142
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.086
+      },
+      {
+        "accession": "IPR012676",
+        "name": "TGS-like",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            83,
+            143
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.084
+      },
+      {
+        "accession": "IPR018163",
+        "name": "Threonyl/alanyl tRNA synthetase, class II-like, putative editing domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            145,
+            321
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.245
+      },
+      {
+        "accession": "IPR036621",
+        "name": "Anticodon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            612,
+            723
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.155
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            304,
+            611
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.426
+      }
+    ],
+    "catalytic_span": [
+      304,
+      618
+    ],
+    "catalytic_entries_used": [
+      "IPR002314",
+      "IPR006195",
+      "IPR033728",
+      "IPR045864"
+    ]
+  },
+  "P26640": {
+    "symbol": "VARS1",
+    "length": 1264,
+    "entries": [
+      {
+        "accession": "IPR002303",
+        "name": "Valine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            277,
+            1261
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.779
+      },
+      {
+        "accession": "IPR002300",
+        "name": "Aminoacyl-tRNA synthetase, class Ia",
+        "type": "domain",
+        "frags": [
+          [
+            309,
+            939
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.499
+      },
+      {
+        "accession": "IPR004046",
+        "name": "Glutathione S-transferase, C-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            109,
+            198
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.071
+      },
+      {
+        "accession": "IPR010987",
+        "name": "Glutathione S-transferase, C-terminal-like",
+        "type": "domain",
+        "frags": [
+          [
+            89,
+            219
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.104
+      },
+      {
+        "accession": "IPR013155",
+        "name": "Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            984,
+            1132
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.118
+      },
+      {
+        "accession": "IPR033705",
+        "name": "Valyl tRNA synthetase, anticodon-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            938,
+            1075
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.109
+      },
+      {
+        "accession": "IPR009008",
+        "name": "Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            509,
+            661
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.121
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            950,
+            1206
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.203
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            298,
+            510
+          ],
+          [
+            653,
+            856
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.33
+      },
+      {
+        "accession": "IPR036282",
+        "name": "Glutathione S-transferase, C-terminal domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            87,
+            209
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.097
+      },
+      {
+        "accession": "IPR037118",
+        "name": "Valyl-tRNA synthetase, tRNA-binding arm superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            1189,
+            1259
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.056
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            344,
+            355
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.009
+      }
+    ],
+    "catalytic_span": [
+      298,
+      939
+    ],
+    "catalytic_entries_used": [
+      "IPR002300",
+      "IPR014729"
+    ]
+  },
+  "P23381": {
+    "symbol": "WARS1",
+    "length": 471,
+    "entries": [
+      {
+        "accession": "IPR002305",
+        "name": "Aminoacyl-tRNA synthetase, class Ic",
+        "type": "family",
+        "frags": [
+          [
+            152,
+            439
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.611
+      },
+      {
+        "accession": "IPR002306",
+        "name": "Tryptophan-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            154,
+            465
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.662
+      },
+      {
+        "accession": "IPR000738",
+        "name": "WHEP-TRS domain",
+        "type": "domain",
+        "frags": [
+          [
+            8,
+            68
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.13
+      },
+      {
+        "accession": "IPR009068",
+        "name": "uS15/NS1, RNA-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            9,
+            64
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.119
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            76,
+            353
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.59
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            164,
+            174
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.023
+      }
+    ],
+    "catalytic_span": [
+      76,
+      353
+    ],
+    "catalytic_entries_used": [
+      "IPR014729"
+    ]
+  },
+  "P54577": {
+    "symbol": "YARS1",
+    "length": 528,
+    "entries": [
+      {
+        "accession": "IPR002305",
+        "name": "Aminoacyl-tRNA synthetase, class Ic",
+        "type": "family",
+        "frags": [
+          [
+            32,
+            321
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.549
+      },
+      {
+        "accession": "IPR002307",
+        "name": "Tyrosine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            9,
+            320
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.591
+      },
+      {
+        "accession": "IPR002547",
+        "name": "tRNA-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            364,
+            468
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.199
+      },
+      {
+        "accession": "IPR012340",
+        "name": "Nucleic acid-binding, OB-fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            359,
+            528
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.322
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            2,
+            213
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.402
+      }
+    ],
+    "catalytic_span": [
+      2,
+      213
+    ],
+    "catalytic_entries_used": [
+      "IPR014729"
+    ]
+  },
+  "Q5JTZ9": {
+    "symbol": "AARS2",
+    "length": 985,
+    "entries": [
+      {
+        "accession": "IPR002318",
+        "name": "Alanine-tRNA ligase, class IIc",
+        "type": "family",
+        "frags": [
+          [
+            34,
+            981
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.962
+      },
+      {
+        "accession": "IPR023033",
+        "name": "Alanine-tRNA ligase, eukaryota/bacteria",
+        "type": "family",
+        "frags": [
+          [
+            38,
+            985
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.962
+      },
+      {
+        "accession": "IPR012947",
+        "name": "Threonyl/alanyl tRNA synthetase, SAD",
+        "type": "domain",
+        "frags": [
+          [
+            721,
+            779
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.06
+      },
+      {
+        "accession": "IPR018164",
+        "name": "Alanyl-tRNA synthetase, class IIc, N-terminal",
+        "type": "domain",
+        "frags": [
+          [
+            42,
+            623
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.591
+      },
+      {
+        "accession": "IPR018165",
+        "name": "Alanyl-tRNA synthetase, class IIc, core domain",
+        "type": "domain",
+        "frags": [
+          [
+            37,
+            792
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.768
+      },
+      {
+        "accession": "IPR009000",
+        "name": "Translation protein, beta-barrel domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            545,
+            620
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.077
+      },
+      {
+        "accession": "IPR018162",
+        "name": "Alanine-tRNA ligase, class IIc, anti-codon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            285,
+            493
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.212
+      },
+      {
+        "accession": "IPR018163",
+        "name": "Threonyl/alanyl tRNA synthetase, class II-like, putative editing domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            620,
+            796
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.18
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            37,
+            284
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.252
+      }
+    ],
+    "catalytic_span": [
+      37,
+      792
+    ],
+    "catalytic_entries_used": [
+      "IPR018165",
+      "IPR045864"
+    ]
+  },
+  "Q9HA77": {
+    "symbol": "CARS2",
+    "length": 564,
+    "entries": [
+      {
+        "accession": "IPR015803",
+        "name": "Cysteine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            52,
+            552
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.888
+      },
+      {
+        "accession": "IPR024909",
+        "name": "Cysteinyl-tRNA synthetase/mycothiol ligase",
+        "type": "family",
+        "frags": [
+          [
+            39,
+            560
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.926
+      },
+      {
+        "accession": "IPR032678",
+        "name": "tRNA synthetases class I, catalytic domain",
+        "type": "domain",
+        "frags": [
+          [
+            53,
+            364
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.553
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            386,
+            550
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.293
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            39,
+            356
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.564
+      }
+    ],
+    "catalytic_span": [
+      39,
+      364
+    ],
+    "catalytic_entries_used": [
+      "IPR032678",
+      "IPR014729"
+    ]
+  },
+  "Q6PI48": {
+    "symbol": "DARS2",
+    "length": 645,
+    "entries": [
+      {
+        "accession": "IPR002312",
+        "name": "Aspartyl/Asparaginyl-tRNA synthetase, class IIb",
+        "type": "family",
+        "frags": [
+          [
+            239,
+            251
+          ],
+          [
+            256,
+            269
+          ],
+          [
+            527,
+            543
+          ],
+          [
+            568,
+            582
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.091
+      },
+      {
+        "accession": "IPR004524",
+        "name": "Aspartate-tRNA ligase, type 1",
+        "type": "family",
+        "frags": [
+          [
+            49,
+            635
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.91
+      },
+      {
+        "accession": "IPR004364",
+        "name": "Aminoacyl-tRNA synthetase, class II (D/K/N)",
+        "type": "domain",
+        "frags": [
+          [
+            167,
+            606
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.682
+      },
+      {
+        "accession": "IPR004365",
+        "name": "OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",
+        "type": "domain",
+        "frags": [
+          [
+            66,
+            149
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.13
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            187,
+            618
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.67
+      },
+      {
+        "accession": "IPR029351",
+        "name": "GAD domain",
+        "type": "domain",
+        "frags": [
+          [
+            357,
+            452
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.149
+      },
+      {
+        "accession": "IPR047089",
+        "name": "Aspartate-tRNA ligase, type 1, anticodon recognition domain",
+        "type": "domain",
+        "frags": [
+          [
+            50,
+            183
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.208
+      },
+      {
+        "accession": "IPR047090",
+        "name": "Aspartate-tRNA ligase, type 1, core domain",
+        "type": "domain",
+        "frags": [
+          [
+            187,
+            609
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.656
+      },
+      {
+        "accession": "IPR004115",
+        "name": "GAD-like domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            320,
+            471
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.236
+      },
+      {
+        "accession": "IPR012340",
+        "name": "Nucleic acid-binding, OB-fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            40,
+            155
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.18
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            168,
+            625
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.71
+      }
+    ],
+    "catalytic_span": [
+      167,
+      625
+    ],
+    "catalytic_entries_used": [
+      "IPR004364",
+      "IPR006195",
+      "IPR045864"
+    ]
+  },
+  "Q5JPH6": {
+    "symbol": "EARS2",
+    "length": 523,
+    "entries": [
+      {
+        "accession": "IPR000924",
+        "name": "Glutamyl/glutaminyl-tRNA synthetase",
+        "type": "family",
+        "frags": [
+          [
+            40,
+            52
+          ],
+          [
+            54,
+            65
+          ],
+          [
+            69,
+            82
+          ],
+          [
+            226,
+            236
+          ],
+          [
+            242,
+            250
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.113
+      },
+      {
+        "accession": "IPR004527",
+        "name": "Glutamate-tRNA ligase, bacterial/mitochondrial",
+        "type": "family",
+        "frags": [
+          [
+            36,
+            521
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.929
+      },
+      {
+        "accession": "IPR049940",
+        "name": "Glutamyl-Q tRNA(Asp) synthetase/Glutamate--tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            31,
+            520
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.937
+      },
+      {
+        "accession": "IPR020058",
+        "name": "Glutamyl/glutaminyl-tRNA synthetase, class Ib, catalytic domain",
+        "type": "domain",
+        "frags": [
+          [
+            37,
+            351
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.602
+      },
+      {
+        "accession": "IPR033910",
+        "name": "Glutamyl-tRNA synthetase",
+        "type": "domain",
+        "frags": [
+          [
+            36,
+            361
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.623
+      },
+      {
+        "accession": "IPR045462",
+        "name": "Aminoacyl-tRNA synthetase, class I, anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            392,
+            520
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.247
+      },
+      {
+        "accession": "IPR008925",
+        "name": "Aminoacyl-tRNA synthetase, class I, anticodon-binding superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            329,
+            519
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.365
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            30,
+            362
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.637
+      },
+      {
+        "accession": "IPR020751",
+        "name": "Aminoacyl-tRNA synthetase, class I, anticodon-binding domain, subdomain 2",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            432,
+            523
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.176
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            43,
+            54
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.023
+      }
+    ],
+    "catalytic_span": [
+      30,
+      362
+    ],
+    "catalytic_entries_used": [
+      "IPR020058",
+      "IPR014729"
+    ]
+  },
+  "O95363": {
+    "symbol": "FARS2",
+    "length": 451,
+    "entries": [
+      {
+        "accession": "IPR004530",
+        "name": "Phenylalanyl-tRNA synthetase, class IIc, mitochondrial",
+        "type": "family",
+        "frags": [
+          [
+            225,
+            446
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.492
+      },
+      {
+        "accession": "IPR002319",
+        "name": "Phenylalanyl-tRNA synthetase",
+        "type": "domain",
+        "frags": [
+          [
+            76,
+            198
+          ],
+          [
+            242,
+            343
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.499
+      },
+      {
+        "accession": "IPR005121",
+        "name": "Ferrodoxin-fold anticodon-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            358,
+            450
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.206
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            175,
+            356
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.404
+      },
+      {
+        "accession": "IPR036690",
+        "name": "Ferrodoxin-fold anticodon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            353,
+            450
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.217
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            46,
+            353
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.683
+      }
+    ],
+    "catalytic_span": [
+      46,
+      356
+    ],
+    "catalytic_entries_used": [
+      "IPR006195",
+      "IPR045864"
+    ]
+  },
+  "P49590": {
+    "symbol": "HARS2",
+    "length": 506,
+    "entries": [
+      {
+        "accession": "IPR004516",
+        "name": "Histidine-tRNA ligase/ATP phosphoribosyltransferase regulatory subunit",
+        "type": "family",
+        "frags": [
+          [
+            57,
+            501
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.879
+      },
+      {
+        "accession": "IPR015807",
+        "name": "Histidine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            58,
+            491
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.858
+      },
+      {
+        "accession": "IPR004154",
+        "name": "Anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            411,
+            502
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.182
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            62,
+            417
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.704
+      },
+      {
+        "accession": "IPR033656",
+        "name": "Histidyl-anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            409,
+            500
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.182
+      },
+      {
+        "accession": "IPR041715",
+        "name": "Class II Histidinyl-tRNA synthetase (HisRS)-like catalytic core domain",
+        "type": "domain",
+        "frags": [
+          [
+            62,
+            395
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.66
+      },
+      {
+        "accession": "IPR036621",
+        "name": "Anticodon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            406,
+            506
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.2
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            45,
+            405
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.713
+      }
+    ],
+    "catalytic_span": [
+      45,
+      417
+    ],
+    "catalytic_entries_used": [
+      "IPR006195",
+      "IPR041715",
+      "IPR045864"
+    ]
+  },
+  "Q9NSE4": {
+    "symbol": "IARS2",
+    "length": 1012,
+    "entries": [
+      {
+        "accession": "IPR002301",
+        "name": "Isoleucine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            83,
+            872
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.781
+      },
+      {
+        "accession": "IPR023585",
+        "name": "Isoleucine-tRNA ligase, type 1",
+        "type": "family",
+        "frags": [
+          [
+            58,
+            1010
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.942
+      },
+      {
+        "accession": "IPR050081",
+        "name": "Isoleucine--tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            50,
+            1011
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.951
+      },
+      {
+        "accession": "IPR002300",
+        "name": "Aminoacyl-tRNA synthetase, class Ia",
+        "type": "domain",
+        "frags": [
+          [
+            99,
+            710
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.605
+      },
+      {
+        "accession": "IPR010663",
+        "name": "Zinc finger, FPG/IleRS-type",
+        "type": "domain",
+        "frags": [
+          [
+            985,
+            1008
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.024
+      },
+      {
+        "accession": "IPR013155",
+        "name": "Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            756,
+            879
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.123
+      },
+      {
+        "accession": "IPR033708",
+        "name": "Isoleucyl tRNA synthetase type 1, anticodon-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            711,
+            890
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.178
+      },
+      {
+        "accession": "IPR009008",
+        "name": "Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            258,
+            468
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.208
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            725,
+            1010
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.283
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            98,
+            257
+          ],
+          [
+            586,
+            708
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.28
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            116,
+            127
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.012
+      }
+    ],
+    "catalytic_span": [
+      98,
+      710
+    ],
+    "catalytic_entries_used": [
+      "IPR002300",
+      "IPR014729"
+    ]
+  },
+  "Q15031": {
+    "symbol": "LARS2",
+    "length": 903,
+    "entries": [
+      {
+        "accession": "IPR002302",
+        "name": "Leucine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            38,
+            901
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.957
+      },
+      {
+        "accession": "IPR002300",
+        "name": "Aminoacyl-tRNA synthetase, class Ia",
+        "type": "domain",
+        "frags": [
+          [
+            61,
+            257
+          ],
+          [
+            444,
+            600
+          ],
+          [
+            638,
+            678
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.437
+      },
+      {
+        "accession": "IPR013155",
+        "name": "Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            727,
+            852
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.14
+      },
+      {
+        "accession": "IPR025709",
+        "name": "Leucyl-tRNA synthetase, editing domain",
+        "type": "domain",
+        "frags": [
+          [
+            271,
+            330
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.066
+      },
+      {
+        "accession": "IPR009008",
+        "name": "Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            277,
+            434
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.175
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            685,
+            855
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.189
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            81,
+            275
+          ],
+          [
+            414,
+            605
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.429
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            91,
+            102
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.013
+      }
+    ],
+    "catalytic_span": [
+      61,
+      678
+    ],
+    "catalytic_entries_used": [
+      "IPR002300",
+      "IPR014729"
+    ]
+  },
+  "Q96GW9": {
+    "symbol": "MARS2",
+    "length": 593,
+    "entries": [
+      {
+        "accession": "IPR014758",
+        "name": "Methionyl-tRNA synthetase",
+        "type": "family",
+        "frags": [
+          [
+            46,
+            545
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.843
+      },
+      {
+        "accession": "IPR023457",
+        "name": "Methionine-tRNA synthetase, type 2",
+        "type": "family",
+        "frags": [
+          [
+            44,
+            581
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.907
+      },
+      {
+        "accession": "IPR015413",
+        "name": "Methionyl/Leucyl tRNA synthetase",
+        "type": "domain",
+        "frags": [
+          [
+            46,
+            410
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.616
+      },
+      {
+        "accession": "IPR033911",
+        "name": "Methioninyl-tRNA synthetase core domain",
+        "type": "domain",
+        "frags": [
+          [
+            44,
+            386
+          ],
+          [
+            398,
+            409
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.599
+      },
+      {
+        "accession": "IPR041872",
+        "name": "Methionyl-tRNA synthetase, anticodon-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            395,
+            542
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.25
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            399,
+            579
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.305
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            46,
+            379
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.563
+      }
+    ],
+    "catalytic_span": [
+      46,
+      379
+    ],
+    "catalytic_entries_used": [
+      "IPR014729"
+    ]
+  },
+  "Q96I59": {
+    "symbol": "NARS2",
+    "length": 477,
+    "entries": [
+      {
+        "accession": "IPR002312",
+        "name": "Aspartyl/Asparaginyl-tRNA synthetase, class IIb",
+        "type": "family",
+        "frags": [
+          [
+            217,
+            229
+          ],
+          [
+            233,
+            246
+          ],
+          [
+            393,
+            409
+          ],
+          [
+            432,
+            446
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.124
+      },
+      {
+        "accession": "IPR004522",
+        "name": "Asparagine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            26,
+            477
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.948
+      },
+      {
+        "accession": "IPR004364",
+        "name": "Aminoacyl-tRNA synthetase, class II (D/K/N)",
+        "type": "domain",
+        "frags": [
+          [
+            138,
+            470
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.698
+      },
+      {
+        "accession": "IPR004365",
+        "name": "OB-fold nucleic acid binding domain, AA-tRNA synthetase-type",
+        "type": "domain",
+        "frags": [
+          [
+            44,
+            118
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.157
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            156,
+            467
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.654
+      },
+      {
+        "accession": "IPR012340",
+        "name": "Nucleic acid-binding, OB-fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            18,
+            124
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.224
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            129,
+            476
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.73
+      }
+    ],
+    "catalytic_span": [
+      129,
+      476
+    ],
+    "catalytic_entries_used": [
+      "IPR004364",
+      "IPR006195",
+      "IPR045864"
+    ]
+  },
+  "Q7L3T8": {
+    "symbol": "PARS2",
+    "length": 475,
+    "entries": [
+      {
+        "accession": "IPR002316",
+        "name": "Proline-tRNA ligase, class IIa",
+        "type": "family",
+        "frags": [
+          [
+            116,
+            134
+          ],
+          [
+            152,
+            163
+          ],
+          [
+            183,
+            191
+          ],
+          [
+            193,
+            204
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.109
+      },
+      {
+        "accession": "IPR050062",
+        "name": "Proline-tRNA synthetase",
+        "type": "family",
+        "frags": [
+          [
+            41,
+            469
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.903
+      },
+      {
+        "accession": "IPR002314",
+        "name": "Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",
+        "type": "domain",
+        "frags": [
+          [
+            144,
+            353
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.442
+      },
+      {
+        "accession": "IPR004154",
+        "name": "Anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            371,
+            443
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.154
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            54,
+            376
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.68
+      },
+      {
+        "accession": "IPR033730",
+        "name": "Prokaryote proline-tRNA ligase core domain",
+        "type": "domain",
+        "frags": [
+          [
+            65,
+            354
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.611
+      },
+      {
+        "accession": "IPR036621",
+        "name": "Anticodon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            358,
+            474
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.246
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            59,
+            373
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.663
+      }
+    ],
+    "catalytic_span": [
+      54,
+      376
+    ],
+    "catalytic_entries_used": [
+      "IPR002314",
+      "IPR006195",
+      "IPR045864"
+    ]
+  },
+  "Q5T160": {
+    "symbol": "RARS2",
+    "length": 578,
+    "entries": [
+      {
+        "accession": "IPR001278",
+        "name": "Arginine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            6,
+            578
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.991
+      },
+      {
+        "accession": "IPR008909",
+        "name": "DALR anticodon binding",
+        "type": "domain",
+        "frags": [
+          [
+            463,
+            578
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.201
+      },
+      {
+        "accession": "IPR035684",
+        "name": "Arginyl-tRNA synthetase, catalytic core domain",
+        "type": "domain",
+        "frags": [
+          [
+            123,
+            449
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.566
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            458,
+            578
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.209
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            122,
+            455
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.578
+      },
+      {
+        "accession": "IPR036695",
+        "name": "Arginyl tRNA synthetase N-terminal domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            4,
+            113
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.19
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            134,
+            145
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.021
+      }
+    ],
+    "catalytic_span": [
+      122,
+      455
+    ],
+    "catalytic_entries_used": [
+      "IPR035684",
+      "IPR014729"
+    ]
+  },
+  "Q9NP81": {
+    "symbol": "SARS2",
+    "length": 518,
+    "entries": [
+      {
+        "accession": "IPR002317",
+        "name": "Serine-tRNA ligase, type1",
+        "type": "family",
+        "frags": [
+          [
+            58,
+            493
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.842
+      },
+      {
+        "accession": "IPR002314",
+        "name": "Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",
+        "type": "domain",
+        "frags": [
+          [
+            292,
+            468
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.342
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            202,
+            478
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.535
+      },
+      {
+        "accession": "IPR033729",
+        "name": "Serine-tRNA ligase catalytic core domain",
+        "type": "domain",
+        "frags": [
+          [
+            185,
+            485
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.581
+      },
+      {
+        "accession": "IPR010978",
+        "name": "Class I and II aminoacyl-tRNA synthetase, tRNA-binding arm",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            58,
+            179
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.236
+      },
+      {
+        "accession": "IPR042103",
+        "name": "Serine-tRNA synthetase, type1, N-terminal domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            58,
+            171
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.22
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            172,
+            490
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.616
+      }
+    ],
+    "catalytic_span": [
+      172,
+      490
+    ],
+    "catalytic_entries_used": [
+      "IPR002314",
+      "IPR006195",
+      "IPR033729",
+      "IPR045864"
+    ]
+  },
+  "Q9BW92": {
+    "symbol": "TARS2",
+    "length": 718,
+    "entries": [
+      {
+        "accession": "IPR002320",
+        "name": "Threonine-tRNA ligase, class IIa",
+        "type": "family",
+        "frags": [
+          [
+            126,
+            709
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.813
+      },
+      {
+        "accession": "IPR002314",
+        "name": "Aminoacyl-tRNA synthetase, class II (G/ P/ S/T)",
+        "type": "domain",
+        "frags": [
+          [
+            399,
+            602
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.284
+      },
+      {
+        "accession": "IPR004095",
+        "name": "TGS",
+        "type": "domain",
+        "frags": [
+          [
+            55,
+            121
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.093
+      },
+      {
+        "accession": "IPR004154",
+        "name": "Anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            615,
+            705
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.127
+      },
+      {
+        "accession": "IPR006195",
+        "name": "Aminoacyl-tRNA synthetase, class II",
+        "type": "domain",
+        "frags": [
+          [
+            328,
+            608
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.391
+      },
+      {
+        "accession": "IPR012947",
+        "name": "Threonyl/alanyl tRNA synthetase, SAD",
+        "type": "domain",
+        "frags": [
+          [
+            228,
+            277
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.07
+      },
+      {
+        "accession": "IPR033728",
+        "name": "Threonine-tRNA ligase catalytic core domain",
+        "type": "domain",
+        "frags": [
+          [
+            300,
+            613
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.437
+      },
+      {
+        "accession": "IPR047246",
+        "name": "Threonine-tRNA ligase, class IIa, anticodon-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            613,
+            704
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.128
+      },
+      {
+        "accession": "IPR012675",
+        "name": "Beta-grasp domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            59,
+            120
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.086
+      },
+      {
+        "accession": "IPR012676",
+        "name": "TGS-like",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            61,
+            122
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.086
+      },
+      {
+        "accession": "IPR018163",
+        "name": "Threonyl/alanyl tRNA synthetase, class II-like, putative editing domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            122,
+            300
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.249
+      },
+      {
+        "accession": "IPR036621",
+        "name": "Anticodon-binding domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            607,
+            718
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.156
+      },
+      {
+        "accession": "IPR045864",
+        "name": "Class II Aminoacyl-tRNA synthetase/Biotinyl protein ligase (BPL) and lipoyl protein ligase (LPL)",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            284,
+            606
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.45
+      }
+    ],
+    "catalytic_span": [
+      284,
+      613
+    ],
+    "catalytic_entries_used": [
+      "IPR002314",
+      "IPR006195",
+      "IPR033728",
+      "IPR045864"
+    ]
+  },
+  "Q5ST30": {
+    "symbol": "VARS2",
+    "length": 1063,
+    "entries": [
+      {
+        "accession": "IPR002303",
+        "name": "Valine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            80,
+            1051
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.914
+      },
+      {
+        "accession": "IPR002300",
+        "name": "Aminoacyl-tRNA synthetase, class Ia",
+        "type": "domain",
+        "frags": [
+          [
+            113,
+            730
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.581
+      },
+      {
+        "accession": "IPR013155",
+        "name": "Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding",
+        "type": "domain",
+        "frags": [
+          [
+            779,
+            927
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.14
+      },
+      {
+        "accession": "IPR033705",
+        "name": "Valyl tRNA synthetase, anticodon-binding domain",
+        "type": "domain",
+        "frags": [
+          [
+            734,
+            868
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.127
+      },
+      {
+        "accession": "IPR009008",
+        "name": "Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            313,
+            462
+          ]
+        ],
+        "category": "appended_editing",
+        "span_frac": 0.141
+      },
+      {
+        "accession": "IPR009080",
+        "name": "Aminoacyl-tRNA synthetase, class Ia, anticodon-binding",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            746,
+            992
+          ]
+        ],
+        "category": "anticodon",
+        "span_frac": 0.232
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            102,
+            298
+          ],
+          [
+            437,
+            659
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.395
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            146,
+            157
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.011
+      }
+    ],
+    "catalytic_span": [
+      102,
+      730
+    ],
+    "catalytic_entries_used": [
+      "IPR002300",
+      "IPR014729"
+    ]
+  },
+  "Q9UGM6": {
+    "symbol": "WARS2",
+    "length": 360,
+    "entries": [
+      {
+        "accession": "IPR002305",
+        "name": "Aminoacyl-tRNA synthetase, class Ic",
+        "type": "family",
+        "frags": [
+          [
+            33,
+            314
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.783
+      },
+      {
+        "accession": "IPR002306",
+        "name": "Tryptophan-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            34,
+            359
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.906
+      },
+      {
+        "accession": "IPR024109",
+        "name": "Tryptophan-tRNA ligase, bacterial-type",
+        "type": "family",
+        "frags": [
+          [
+            34,
+            360
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.908
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            36,
+            358
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.897
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            43,
+            52
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.028
+      }
+    ],
+    "catalytic_span": [
+      36,
+      358
+    ],
+    "catalytic_entries_used": [
+      "IPR014729"
+    ]
+  },
+  "Q9Y2Z4": {
+    "symbol": "YARS2",
+    "length": 477,
+    "entries": [
+      {
+        "accession": "IPR002305",
+        "name": "Aminoacyl-tRNA synthetase, class Ic",
+        "type": "family",
+        "frags": [
+          [
+            74,
+            374
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.631
+      },
+      {
+        "accession": "IPR002307",
+        "name": "Tyrosine-tRNA ligase",
+        "type": "family",
+        "frags": [
+          [
+            74,
+            474
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.841
+      },
+      {
+        "accession": "IPR024088",
+        "name": "Tyrosine-tRNA ligase, bacterial-type",
+        "type": "family",
+        "frags": [
+          [
+            32,
+            475
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.931
+      },
+      {
+        "accession": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            28,
+            273
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.516
+      },
+      {
+        "accession": "IPR036986",
+        "name": "RNA-binding S4 domain superfamily",
+        "type": "homologous_superfamily",
+        "frags": [
+          [
+            377,
+            476
+          ]
+        ],
+        "category": "other",
+        "span_frac": 0.21
+      },
+      {
+        "accession": "IPR001412",
+        "name": "Aminoacyl-tRNA synthetase, class I, conserved site",
+        "type": "conserved_site",
+        "frags": [
+          [
+            82,
+            92
+          ]
+        ],
+        "category": "catalytic",
+        "span_frac": 0.023
+      }
+    ],
+    "catalytic_span": [
+      28,
+      273
+    ],
+    "catalytic_entries_used": [
+      "IPR014729"
+    ]
+  }
+}

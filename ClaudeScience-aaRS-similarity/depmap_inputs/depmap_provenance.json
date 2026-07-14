@@ -1,0 +1,68 @@
+{
+  "gene_effect": {
+    "file": "CRISPRGeneEffect.csv",
+    "algorithm": "Chronos",
+    "release": "DepMap Public 24Q4",
+    "release_confidence": "exact \u2014 local size 428,678,699 B matches figshare 24Q4 article 27993248",
+    "n_models": 1178,
+    "shape_subset": "1178 x 37 aaRS genes"
+  },
+  "expression": {
+    "file": "OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+    "units": "log2(TPM+1)",
+    "release": "LATER than 24Q4 (release mismatch \u2014 DOCUMENTED CAVEAT)",
+    "release_confidence": "local size 616,166,707 B != figshare 24Q4 (506,628,654 B); file dated 2025-04-04, i.e. a post-24Q4 release",
+    "n_models": 1673,
+    "shape_subset": "1673 x 37 aaRS genes",
+    "caveat": "Expression is from a later DepMap release than the 24Q4 gene-effect matrix. Join is on ModelID; per-line expression is stable across releases, so cross-release use is acceptable but must be disclosed. 1103 models overlap GE+EX."
+  },
+  "model_metadata": {
+    "file": "Model.csv",
+    "n_models": 2105
+  },
+  "anchors": {
+    "NB4": {
+      "id": "ACH-000294",
+      "group": "sensitive",
+      "disease": "Acute Myeloid Leukemia"
+    },
+    "U937": {
+      "id": "ACH-000406",
+      "group": "sensitive",
+      "disease": "Acute Myeloid Leukemia"
+    },
+    "THP1": {
+      "id": "ACH-000146",
+      "group": "resistant",
+      "disease": "Acute Myeloid Leukemia"
+    },
+    "KU812": {
+      "id": "ACH-000074",
+      "group": "resistant",
+      "disease": "Myeloproliferative Neoplasms (CML blast-crisis line; Myeloid lineage) \u2014 NOTE not AML per Oncotree"
+    }
+  },
+  "panel": {
+    "AML_with_data": 27,
+    "Myeloid_lineage_with_data": 39,
+    "GE_EX_overlap": 1103
+  },
+  "anchor_preview": {
+    "NB4": {
+      "RARS2_effect": -0.776,
+      "RARS1_expr": 5.683
+    },
+    "U937": {
+      "RARS2_effect": -1.015,
+      "RARS1_expr": 5.619
+    },
+    "THP1": {
+      "RARS2_effect": -0.356,
+      "RARS1_expr": 5.683
+    },
+    "KU812": {
+      "RARS2_effect": -0.355,
+      "RARS1_expr": 5.969
+    }
+  }
+}

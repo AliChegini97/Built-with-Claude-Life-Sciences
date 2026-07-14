@@ -1,0 +1,7 @@
+{
+  "issue": "Sanger Project Score biological-replicate availability",
+  "finding": "The directly-reachable Sanger CMP gateway (cog.sanger.ac.uk) serves only the 2018/2019 Project Score freeze (essentiality_matrices.zip, Behan et al. 2019). That freeze has 324 lines but only 2 AML lines (OCI-AML2, OCI-AML3), NONE of the 4 anchor lines (NB4/U937/THP1/KU812), and \u2014 being a selective-essentiality matrix \u2014 excludes the core-essential CYTOSOLIC aaRS entirely (19 aaRS present: all 17 mitochondrial paralogs [the *2-suffixed genes] + FARSA/FARSB; ZERO cytosolic *1 genes). It cannot serve as a myeloid RARS2/RARS1 buffering replicate.",
+  "newer_release": "The Pacini-2021 integrated Project Score (the version the project convention refers to) downloads via the same figshare/S3-redirect path that was denied; not reachable.",
+  "resolution": "Run the primary buffering test on DepMap 24Q4 (complete: 1178 lines, all 37 aaRS, all 4 anchors). Replace the Sanger cross-dataset replicate with a WITHIN-DepMap robustness check: strict-AML panel (Oncotree 'Acute Myeloid Leukemia', n=27 with data) vs broader Myeloid-lineage panel (n=39). Different line composition provides a genuine sensitivity check on the correlation. Document the Sanger limitation explicitly in the report (project convention: state assumptions/limitations).",
+  "sanger_2019_kept_for": "Can still report RARS2 (and other mitochondrial aaRS) selective-essentiality QUALITATIVELY as concordance with DepMap for the 2 shared AML lines, as a weak secondary check \u2014 not a correlation replicate."
+}

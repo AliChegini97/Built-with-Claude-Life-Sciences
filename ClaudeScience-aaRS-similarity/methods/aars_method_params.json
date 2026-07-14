@@ -1,0 +1,255 @@
+{
+  "interpretive_guardrails": [
+    "similarity != compensation; similarity is scaffolding",
+    "informative signal = contrast: interface divergence relative to conserved core (Delta = core - interface)",
+    "class-blocked: never compare across Class I/II",
+    "separate catalytic-core from appended-domain signal (full-length AND catalytic-only)",
+    "flag/gate AlphaFold pLDDT<70",
+    "no proteome-random homology test on catalytic core"
+  ],
+  "part1_sequence": {
+    "msa_tool": "mafft",
+    "msa_mode": "einsi",
+    "msa_cmd": "mafft --genafpair --ep 0 --maxiterate 1000 --thread -1 --reorder",
+    "class_blocked": true,
+    "eprs1_split": {
+      "glu_unit_to": "ClassI",
+      "pro_unit_to": "ClassII"
+    },
+    "pair_align": {
+      "tool": "biopython.PairwiseAligner",
+      "matrix": "BLOSUM62",
+      "mode": "global"
+    },
+    "pid_convention": "identical / columns where BOTH have residue (gap-gap and gap-residue excluded)",
+    "report_coverage": true,
+    "domain_blocks": [
+      "catalytic",
+      "anticodon",
+      "appended_editing"
+    ],
+    "matrices": [
+      "full_length",
+      "catalytic_only"
+    ],
+    "readout": "relative_divergence Delta = catalytic_pid - anticodon_pid (BINDING sign: positive = core conserved, recognition remodeled = interesting); rank pairs; RARS1/RARS2 rank",
+    "proteome_null": "skip unless a specific appended domain flagged borderline"
+  },
+  "part2_structure": {
+    "engine": "tmtools",
+    "tm_ge_same_fold": 0.5,
+    "symmetric_tm": "mean(tm_norm_chain1, tm_norm_chain2)",
+    "plddt_gate": 70,
+    "report_raw_and_gated": true,
+    "runs": [
+      "full_length_gated",
+      "catalytic_only",
+      "anticodon_only"
+    ],
+    "primary_run": "catalytic_only",
+    "distance": "1 - symmetric_TM",
+    "linkage": "average_UPGMA",
+    "class_blocked": true,
+    "cross_class_floor": "~0.2-0.3 (never ranked on same scale)"
+  },
+  "part3a_activesite": {
+    "classI_motifs": {
+      "HIGH": "PS00178 / IPR class-I conserved site",
+      "KMSKS": "mobile loop, 2nd Lys catalytic",
+      "pocket": "Rossmann ATP + aa-specificity"
+    },
+    "classII_motifs": {
+      "motif1": "dimer interface (context only)",
+      "motif2": "catalytic Arg + acidic",
+      "motif3": "2nd Arg (PS00339)",
+      "Mg": "divalent coordination"
+    },
+    "residue_inclusion_rule": "at conserved-site/motif column AND expected residue type; type mismatch = candidate divergence (flag, never discard)",
+    "numbering": "report precursor AND mature for mito (AF includes cleaved MTS)",
+    "scores": [
+      "catalytic_residue_identity",
+      "constellation_RMSD_backbone",
+      "constellation_RMSD_functional_atom",
+      "within_class_column_entropy",
+      "pLDDT_per_residue"
+    ],
+    "mobile_loops_prefer_identity_over_rmsd": [
+      "KMSKS",
+      "motif2_loop"
+    ],
+    "controls": [
+      "within_class_different_specificity_band (RARS1 vs IARS1)",
+      "classI_vs_classII negative (TM<0.3)",
+      "column_label_permutation_null_B10000"
+    ]
+  },
+  "part3b_interface": {
+    "template_transfer": {
+      "superpose": "tmtools apo->complex protein chain",
+      "contact_cutoffs_A": [
+        4.0,
+        5.0
+      ],
+      "subsets": [
+        "anticodon_34_36",
+        "acceptor_CCA",
+        "body"
+      ],
+      "transferability_flag": "TM<0.5 unreliable"
+    },
+    "templates": {
+      "Arg": [
+        "1F7V",
+        "1F7U"
+      ],
+      "Asp": [
+        "1ASY",
+        "1ASZ"
+      ],
+      "Ser": [
+        "1SER"
+      ],
+      "Thr": [
+        "1QF6"
+      ],
+      "Gln": [
+        "1GTR",
+        "1EUQ"
+      ],
+      "Glu": [
+        "1N78",
+        "1N77"
+      ],
+      "Tyr": [
+        "1H3E",
+        "2DLC"
+      ],
+      "Val": [
+        "1GAX",
+        "1IVS"
+      ],
+      "Ile": [
+        "1FFY"
+      ],
+      "Leu": [
+        "2BYT"
+      ]
+    },
+    "axes": [
+      "identity_element_table",
+      "interface_restricted_structure",
+      "electrostatics"
+    ],
+    "electrostatics": {
+      "protonation": "pdb2pqr --ff=PARSE --with-ph=7.4 --titration-state-method=propka",
+      "ph_sensitivity": [
+        7.4,
+        8.0
+      ],
+      "apbs": {
+        "pb": "nonlinear",
+        "eps_solute": 2,
+        "eps_solvent": 78.5,
+        "T_K": 310,
+        "ionic_mM": 150,
+        "focus": "mg-auto",
+        "grid_A": 0.5,
+        "same_grid_both_partners": true
+      },
+      "similarity": "Hodgkin SI computed in-kernel from .dx over interface skin (no webPIPSA)",
+      "outputs": [
+        "SI",
+        "difference_map",
+        "net_face_charge",
+        "positive_coverage_fraction"
+      ]
+    },
+    "report_delta": "Delta = core_similarity - interface_similarity (paired, per pair)",
+    "cofolding": {
+      "status": "optional_corroborating_only",
+      "tools": [
+        "boltz",
+        "chai1"
+      ],
+      "ranked_below": "template_transfer + electrostatics"
+    },
+    "verdict_classes": [
+      "recognition_conserved_compensation_not_excluded",
+      "recognition_remodeled_cross_charging_implausible",
+      "indeterminate"
+    ]
+  },
+  "part4_compensation": {
+    "A_localization": {
+      "primary": "DeepLoc-2.0 (Accurate/ProtT5)",
+      "nterm_scan": "MitoFates cutoff 0.385 on canonical + alt-init variants",
+      "confirmatory": "TargetP-2.0 (if academic download)",
+      "fallback": "UniProt/GO annotation + N-terminal MTS heuristic (uH, net charge, Arg-enrich, acidic-deplete on first 50 aa)",
+      "positive_controls": [
+        "GARS1",
+        "KARS1"
+      ],
+      "key_prior": "RARS1 mito-targeting-negative on every annotation axis"
+    },
+    "B_depmap": {
+      "release": "DepMap Public 24Q4",
+      "geneeffect": "Chronos (not Chronos2)",
+      "files": [
+        "CRISPRGeneEffect.csv",
+        "OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+        "Model.csv"
+      ],
+      "obtain": "figshare API GET api.figshare.com/v2/articles/<id> then per-file download_url; no hardcoded file IDs",
+      "replication": "Sanger Project Score (biological replicate, Pacini 2021)",
+      "expression": "log2(TPM+1)",
+      "panel": {
+        "disease": "Acute Myeloid Leukemia",
+        "lineage": "Myeloid",
+        "sensitive": [
+          "NB4",
+          "U937"
+        ],
+        "resistant": [
+          "THP1",
+          "KU812"
+        ]
+      },
+      "id_mapping": "normalized StrippedCellLineName; never hardcode ACH IDs; lineage sanity-check",
+      "sign_convention": "buffering => raw mito Chronos gene effect POSITIVELY correlates with cyto partner log2(TPM+1)",
+      "statistic": {
+        "primary": "Spearman rho",
+        "cross_checks": [
+          "Pearson",
+          "biweight_midcorrelation"
+        ]
+      },
+      "inference": {
+        "null": "permutation fixing marginals",
+        "B_primary": 10000,
+        "B_final": 40000,
+        "two_sided_primary": true,
+        "one_sided_reported": true,
+        "stratified": "within-lineage",
+        "partial_cor_covariates": [
+          "growth",
+          "global_mito_dependency",
+          "lineage"
+        ],
+        "multiple_testing": "BH-FDR across 17 pairs",
+        "primary_pair": "RARS2/RARS1 (pre-registered)",
+        "ci": "BCa bootstrap over cell lines",
+        "bayesian_prior": null
+      },
+      "confounders": [
+        "lineage_restriction",
+        "growth_rate",
+        "global_mito_dependency",
+        "multiple_testing",
+        "paralog_sgRNA_crosstargeting_DeKegel",
+        "dynamic_range_power_floor",
+        "expression_floor"
+      ]
+    }
+  },
+  "_delta_sign_convention": "Delta = catalytic(core) - anticodon(interface) similarity, uniformly across Parts I/II/III. Positive Delta = catalytic core conserved but recognition surface remodeled (the informative case). This corrects an earlier reciprocal-sign typo in the Part I readout line."
+}
